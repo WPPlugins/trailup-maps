@@ -1,0 +1,752 @@
+.trailup-picker {
+  color: #1d2327;
+
+  /* stylelint-disable-next-line selector-class-pattern -- Public WordPress component class. */
+  &__tabs > .components-tab-panel__tabs {
+    flex-wrap: wrap;
+    gap: 4px;
+    margin: 0;
+    border-bottom: 1px solid #c3c4c7;
+  }
+
+  /* stylelint-disable-next-line selector-class-pattern -- Public WordPress component class. */
+  &__tabs .components-tab-panel__tabs-item {
+    height: auto;
+    min-height: 40px;
+    padding: 10px 14px;
+    background: #dcdcde;
+    color: #50575e;
+    font-size: 14px;
+
+    &.is-active {
+      background: #fff;
+      color: #1d2327;
+    }
+  }
+
+  /* stylelint-disable-next-line selector-class-pattern -- Public WordPress component class. */
+  &__tabs > .components-tab-panel__tab-content {
+    padding: 24px 0;
+  }
+
+  &__intro {
+    margin-bottom: 20px;
+
+    h2 {
+      margin: 0 0 8px;
+    }
+
+    p {
+      max-width: 100ch;
+      margin: 0;
+      color: #50575e;
+    }
+  }
+
+  /* stylelint-disable selector-class-pattern -- Public WordPress component classes. */
+  .components-base-control__label,
+  .components-input-control__label {
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: none;
+  }
+  /* stylelint-enable selector-class-pattern */
+
+  &__filters {
+    display: grid;
+    grid-template-columns: minmax(200px, 2fr) repeat(3, minmax(140px, 1fr));
+    gap: 16px;
+    align-items: end;
+    padding: 16px;
+    border: 1px solid #c3c4c7;
+    background: #fff;
+
+    /* stylelint-disable-next-line selector-class-pattern -- Public WordPress component class. */
+    .components-base-control__field {
+      margin-bottom: 0;
+    }
+  }
+
+  &__results {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+    gap: 20px;
+    margin: 24px 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__pagination,
+  &__loading {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: flex-end;
+    min-height: 40px;
+  }
+
+  &__loading {
+    justify-content: center;
+    min-height: 180px;
+  }
+
+  &__empty {
+    padding: 48px 24px;
+    border: 1px solid #c3c4c7;
+    background: #fff;
+    text-align: center;
+
+    .dashicons {
+      width: 40px;
+      height: 40px;
+      color: #646970;
+      font-size: 40px;
+    }
+  }
+
+  &__link {
+    margin-bottom: 20px;
+
+    summary {
+      width: fit-content;
+      color: var(--wp-admin-theme-color, #2271b1);
+      cursor: pointer;
+      text-decoration: underline;
+    }
+  }
+
+  &__link-form {
+    max-width: 640px;
+    padding: 16px 0;
+  }
+}
+
+.trailup-map-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  margin: 0;
+  border: 1px solid #c3c4c7;
+  background: #fff;
+
+  &__body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 20px;
+
+    h3 {
+      min-height: 3em;
+      margin: 8px 0 12px;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+  }
+
+  &__header {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 24px;
+  }
+
+  &__footer {
+    padding: 12px 20px;
+    border-top: 1px solid #dcdcde;
+  }
+
+  &__type {
+    color: #646970;
+    font-size: 12px;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: auto;
+    padding-top: 4px;
+  }
+}
+
+.trailup-admin {
+  min-width: 0;
+  max-width: none;
+
+  &__heading {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-top: 9px;
+
+    h1.wp-heading-inline {
+      margin: 0;
+      padding: 0;
+    }
+
+    .page-title-action {
+      top: 0;
+      margin: 0;
+    }
+  }
+
+  .trailup-connection {
+    margin-bottom: 24px;
+    padding: 16px 20px;
+    border: 1px solid #c3c4c7;
+    background: #fff;
+
+    h2 {
+      margin-top: 0;
+    }
+  }
+}
+
+@media (width <= 900px) {
+  .trailup-picker {
+    &__filters {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}
+
+@media (width <= 480px) {
+  .trailup-picker {
+    &__filters {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+}
+
+.trailup-route-photo {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 5 / 3;
+  border-bottom: 1px solid #dcdcde;
+  background: #f0f0f1;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__credit {
+    position: absolute;
+    inset: auto 0 0;
+    padding: 18px 12px 6px;
+    background: linear-gradient(transparent, rgb(0 0 0 / 75%));
+    color: #fff;
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  &__empty {
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+    color: #646970;
+
+    .dashicons {
+      width: 40px;
+      height: 40px;
+      font-size: 40px;
+    }
+  }
+}
+
+.trailup-route-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 0 0 20px;
+  color: #50575e;
+}
+
+.trailup-map-details {
+  width: 960px;
+  max-height: calc(100vh - 64px);
+  max-width: calc(100vw - 32px);
+
+  &__description {
+    white-space: pre-line;
+    line-height: 1.7;
+  }
+
+  &__photo-credit {
+    margin: 16px 0;
+    color: #646970;
+    font-size: 12px;
+  }
+
+  &__map {
+    margin-top: 24px;
+
+    .trailup-embed-preview-canvas {
+      height: 520px;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #dcdcde;
+  }
+}
+
+.trailup-connection-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 0 0 24px;
+  color: #50575e;
+
+  .dashicons {
+    color: #008a20;
+  }
+
+  a {
+    margin-left: 8px;
+  }
+}
+
+.trailup-workflow-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  margin: 24px 0;
+  padding: 0 0 20px;
+  border-bottom: 1px solid #dcdcde;
+  list-style: none;
+
+  li {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin: 0;
+    color: #646970;
+
+    > span {
+      display: flex;
+      width: 28px;
+      height: 28px;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #c3c4c7;
+      border-radius: 50%;
+      background: #fff;
+    }
+
+    &[aria-current='step'] {
+      color: #1d2327;
+      font-weight: 600;
+
+      > span {
+        border-color: var(--wp-admin-theme-color, #2271b1);
+        background: var(--wp-admin-theme-color, #2271b1);
+        color: #fff;
+      }
+    }
+  }
+}
+
+.trailup-workflow-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin: 24px 0;
+}
+
+.trailup-workflow-choice,
+.trailup-workflow-panel {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #c3c4c7;
+  background: #fff;
+
+  h3 {
+    margin: 0 0 12px;
+  }
+
+  p {
+    max-width: 90ch;
+    line-height: 1.6;
+  }
+}
+
+.trailup-workflow-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+
+  > .dashicons {
+    width: 32px;
+    height: 32px;
+    margin-bottom: 16px;
+    color: #646970;
+    font-size: 32px;
+  }
+
+  p {
+    margin: 0 0 24px;
+  }
+
+  /* stylelint-disable-next-line selector-class-pattern -- Public WordPress component class. */
+  > .components-button {
+    margin-top: auto;
+  }
+}
+
+.trailup-workflow-panel {
+  margin: 20px 0;
+
+  fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+}
+
+.trailup-workflow-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.trailup-workspace {
+  min-width: 0;
+
+  &__saved {
+    margin-top: 32px;
+  }
+
+  &__list-heading {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+
+    h3 {
+      margin: 0;
+    }
+  }
+}
+
+.trailup-workflow-empty {
+  margin: 20px 0;
+  padding: 24px;
+  border: 1px solid #dcdcde;
+  background: #fff;
+
+  h3,
+  p {
+    margin: 0 0 8px;
+  }
+}
+
+.trailup-saved-maps {
+  margin: 20px 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 0 12px;
+    padding: 20px;
+    border: 1px solid #c3c4c7;
+    background: #fff;
+  }
+
+  &__info {
+    min-width: 0;
+    flex: 1 1 240px;
+
+    h4 {
+      margin: 0 0 10px;
+      font-size: 14px;
+      overflow-wrap: anywhere;
+    }
+
+    .trailup-route-metrics {
+      margin: 12px 0 0;
+    }
+  }
+
+  .trailup-workflow-actions {
+    margin-top: 0;
+  }
+}
+
+.trailup-map-status {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 2px;
+  background: #f0f0f1;
+  color: #50575e;
+  font-size: 12px;
+
+  &[data-state='published'] {
+    background: #edfaef;
+    color: #006b1b;
+  }
+}
+
+.trailup-workflow-advanced {
+  margin: 20px 0;
+
+  summary {
+    width: fit-content;
+    padding: 8px 0;
+    color: var(--wp-admin-theme-color, #2271b1);
+    cursor: pointer;
+    text-decoration: underline;
+  }
+
+  &[open] > summary {
+    margin-bottom: 12px;
+  }
+}
+
+.trailup-gpx-upload {
+  display: block;
+  margin: 20px 0 24px;
+
+  input {
+    display: block;
+    max-width: 100%;
+    margin-top: 12px;
+  }
+}
+
+.trailup-workflow-preview {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 1000px;
+  margin: 20px 0;
+  border: 1px solid #dcdcde;
+}
+
+.trailup-workflow-progress {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 20px;
+  border: 1px solid #c3c4c7;
+  background: #fff;
+}
+
+.trailup-color-swatch {
+  display: block;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+
+.trailup-color-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* stylelint-disable selector-class-pattern -- Public WordPress classes. */
+.trailup-editor-workspace > .components-button {
+  margin-bottom: 16px;
+}
+
+.trailup-variant-color .components-button {
+  gap: 8px;
+}
+/* stylelint-enable selector-class-pattern */
+.trailup-variant-color {
+  align-self: center;
+}
+
+.trailup-color-picker > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  /* stylelint-disable-next-line selector-class-pattern -- Public WordPress component class. */
+  .components-button {
+    width: 36px;
+    height: 36px;
+    justify-content: center;
+    padding: 4px;
+    border: 1px solid transparent;
+    border-radius: 50%;
+
+    &.is-pressed {
+      border-color: var(--wp-admin-theme-color, #2271b1);
+      outline: 1px solid var(--wp-admin-theme-color, #2271b1);
+      outline-offset: 2px;
+    }
+  }
+}
+
+.trailup-collection-items {
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+
+    /* stylelint-disable selector-class-pattern -- Reuse existing WordPress and plugin classes. */
+    > .trailup-workspace__list-heading,
+    > details {
+      grid-column: 1 / -1;
+    }
+
+    > .components-base-control {
+      margin: 0;
+    }
+    /* stylelint-enable selector-class-pattern */
+    h4 {
+      margin: 0;
+    }
+
+    margin-bottom: 16px;
+    padding: 20px;
+    border: 1px solid #dcdcde;
+  }
+
+  strong {
+    display: block;
+    margin: 0 0 16px;
+  }
+}
+
+.trailup-route-chooser {
+  width: 100%;
+  max-width: 100%;
+
+  /* stylelint-disable-next-line selector-class-pattern -- Public WordPress component class. */
+  .components-tab-panel__tab-content {
+    padding-top: 20px;
+  }
+}
+
+@media (width <= 600px) {
+  .trailup-workflow-choices {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .trailup-workflow-panel,
+  .trailup-workflow-choice {
+    padding: 16px;
+  }
+
+  .trailup-workflow-steps {
+    gap: 12px;
+    font-size: 12px;
+  }
+}
+
+/* WordPress dialogs use portals outside the admin page wrapper. */
+/* stylelint-disable selector-class-pattern -- Public WordPress component classes. */
+:is(.trailup-modal, .trailup-workspace, .trailup-picker__link-form)
+  .components-base-control
+  + .components-button {
+  margin-block-start: 16px;
+}
+/* stylelint-enable selector-class-pattern */
+
+.trailup-editor-workspace {
+  /* stylelint-disable-next-line selector-class-pattern -- Reuse existing picker intro. */
+  .trailup-picker__intro {
+    display: none;
+  }
+
+  .trailup-workflow-panel {
+    border: 0;
+    padding: 0;
+  }
+
+  .trailup-workflow-advanced {
+    margin: 0;
+  }
+}
+
+/* stylelint-disable selector-class-pattern -- Public WordPress component classes. */
+
+/* stylelint-enable selector-class-pattern */
+
+@media (width <= 600px) {
+  .trailup-collection-items > li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .trailup-variant-color {
+    justify-self: start;
+  }
+}
+
+.trailup-editor-tabs > [role='tablist'] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #c3c4c7;
+}
+
+.trailup-editor-tabs > [role='tablist'] > [role='tab'] {
+  min-height: 40px;
+  margin-bottom: -1px;
+  padding: 10px 16px;
+  border: 1px solid #c3c4c7;
+  border-radius: 4px 4px 0 0;
+  background: #f0f0f1;
+  color: #50575e;
+}
+
+.trailup-editor-tabs > [role='tablist'] > [role='tab'][aria-selected='true'] {
+  border-bottom-color: #fff;
+  background: #fff;
+  color: #1d2327;
+  box-shadow: inset 0 3px 0 var(--wp-admin-theme-color, #2271b1);
+}
+
+.trailup-editor-tabs > [role='tablist'] > [role='tab']:focus-visible {
+  outline: 2px solid var(--wp-admin-theme-color, #2271b1);
+  outline-offset: -4px;
+}
+
+.trailup-editor-create-actions {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.trailup-editor-workspace-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #dcdcde;
+}

@@ -1,0 +1,3132 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "TrailUp WordPress integration",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/v1/publishers/reports": {
+      "get": {
+        "operationId": "PublisherUsageController_report",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublisherReportDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-reports"
+        ]
+      }
+    },
+    "/api/v1/publishers/submissions": {
+      "post": {
+        "operationId": "PublisherSubmissionsController_create",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SubmitPublisherRouteDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublisherSubmissionDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-submissions"
+        ]
+      },
+      "get": {
+        "operationId": "PublisherSubmissionsController_library",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublisherSubmissionsDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-submissions"
+        ]
+      }
+    },
+    "/api/v1/publishers/planner-sessions": {
+      "post": {
+        "operationId": "PublisherPlannerController_start",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlannerLaunchDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-planner"
+        ]
+      }
+    },
+    "/api/v1/publishers/planner-sessions/{id}": {
+      "get": {
+        "operationId": "PublisherPlannerController_status",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlannerStatusDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-planner"
+        ]
+      }
+    },
+    "/api/v1/publishers/collections": {
+      "post": {
+        "operationId": "PublisherCollectionsController_save",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CollectionInputDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CollectionDraftDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-collections"
+        ]
+      },
+      "get": {
+        "operationId": "PublisherCollectionsController_library",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CollectionLibraryDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-collections"
+        ]
+      }
+    },
+    "/api/v1/publishers/collections/{id}": {
+      "put": {
+        "operationId": "PublisherCollectionsController_edit",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CollectionInputDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CollectionDraftDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-collections"
+        ]
+      },
+      "get": {
+        "operationId": "PublisherCollectionsController_draft",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CollectionDraftDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-collections"
+        ]
+      }
+    },
+    "/api/v1/publishers/collections/{id}/publish": {
+      "post": {
+        "operationId": "PublisherCollectionsController_publishDraft",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublisherPublishDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CollectionManifestDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-collections"
+        ]
+      }
+    },
+    "/api/v1/publishers/collections/{id}/preview": {
+      "get": {
+        "operationId": "PublisherCollectionsController_image",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "image/png": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              },
+              "image/webp": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-collections"
+        ]
+      }
+    },
+    "/api/v1/embeds/collection/{id}": {
+      "get": {
+        "operationId": "PublicCollectionsController_manifest",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CollectionManifestDto"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "wordpress-collection-embeds"
+        ]
+      }
+    },
+    "/api/v1/embeds/collection/{id}/geometry": {
+      "get": {
+        "operationId": "PublicCollectionsController_outline",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CollectionGeometryDto"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "wordpress-collection-embeds"
+        ]
+      }
+    },
+    "/api/v1/embeds/collection/{id}/items/{itemId}/geometry": {
+      "get": {
+        "operationId": "PublicCollectionsController_item",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          },
+          {
+            "name": "itemId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CollectionGeometryDto"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "wordpress-collection-embeds"
+        ]
+      }
+    },
+    "/api/v1/embeds/collection/{id}/preview": {
+      "get": {
+        "operationId": "PublicCollectionsController_image",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "image/png": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              },
+              "image/webp": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "wordpress-collection-embeds"
+        ]
+      }
+    },
+    "/api/v1/publishers/catalog/maps": {
+      "get": {
+        "operationId": "wordpressGetCatalogMetadata",
+        "parameters": [
+          {
+            "name": "ids",
+            "required": true,
+            "in": "query",
+            "description": "Comma-separated public route UUIDs; up to 100.",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CatalogMetadataDto"
+                }
+              }
+            }
+          }
+        },
+        "summary": "",
+        "tags": [
+          "wordpress-catalog"
+        ]
+      }
+    },
+    "/api/v1/publishers/catalog": {
+      "get": {
+        "operationId": "wordpressSearchCatalog",
+        "parameters": [
+          {
+            "name": "query",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "maxLength": 120,
+              "type": "string"
+            }
+          },
+          {
+            "name": "region",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "maxLength": 120,
+              "type": "string"
+            }
+          },
+          {
+            "name": "difficulty",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "easy",
+                "moderate",
+                "hard"
+              ]
+            }
+          },
+          {
+            "name": "maxDurationMin",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "minimum": 30,
+              "maximum": 720,
+              "type": "number"
+            }
+          },
+          {
+            "name": "limit",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "minimum": 1,
+              "maximum": 20,
+              "default": 12,
+              "allOf": [
+                {
+                  "$ref": "#/components/schemas/Object"
+                }
+              ]
+            }
+          },
+          {
+            "name": "offset",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "minimum": 0,
+              "maximum": 10000,
+              "default": 0,
+              "allOf": [
+                {
+                  "$ref": "#/components/schemas/Object"
+                }
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CatalogSearchDto"
+                }
+              }
+            }
+          }
+        },
+        "summary": "",
+        "tags": [
+          "wordpress-catalog"
+        ]
+      }
+    },
+    "/api/v1/embeds/catalog/resolve": {
+      "get": {
+        "operationId": "wordpressResolveCatalog",
+        "parameters": [
+          {
+            "name": "url",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "maxLength": 2048,
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CatalogMapDto"
+                }
+              }
+            }
+          }
+        },
+        "summary": "",
+        "tags": [
+          "wordpress-catalog"
+        ]
+      }
+    },
+    "/api/v1/embeds/catalog/{routeId}/geometry": {
+      "get": {
+        "operationId": "wordpressGetGeometry",
+        "parameters": [
+          {
+            "name": "routeId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          },
+          {
+            "name": "revision",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "maxLength": 160,
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CatalogGeometryDto"
+                }
+              }
+            }
+          }
+        },
+        "summary": "",
+        "tags": [
+          "wordpress-catalog"
+        ]
+      }
+    },
+    "/api/v1/embeds/catalog/{routeId}/preview": {
+      "get": {
+        "operationId": "wordpressGetPreview",
+        "parameters": [
+          {
+            "name": "routeId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          },
+          {
+            "name": "revision",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "maxLength": 160,
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "image/png": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              },
+              "image/webp": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          }
+        },
+        "summary": "",
+        "tags": [
+          "wordpress-catalog"
+        ]
+      }
+    },
+    "/api/v1/embeds/catalog/{routeId}": {
+      "get": {
+        "operationId": "wordpressGetMap",
+        "parameters": [
+          {
+            "name": "routeId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CatalogMapDto"
+                }
+              }
+            }
+          }
+        },
+        "summary": "",
+        "tags": [
+          "wordpress-catalog"
+        ]
+      }
+    },
+    "/api/v1/oembed": {
+      "get": {
+        "operationId": "wordpressGetOembed",
+        "parameters": [
+          {
+            "name": "url",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "maxLength": 2048,
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "json"
+              ]
+            }
+          },
+          {
+            "name": "maxwidth",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "minimum": 280,
+              "maximum": 1600,
+              "default": 700,
+              "allOf": [
+                {
+                  "$ref": "#/components/schemas/Object"
+                }
+              ]
+            }
+          },
+          {
+            "name": "maxheight",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "minimum": 280,
+              "maximum": 900,
+              "default": 440,
+              "allOf": [
+                {
+                  "$ref": "#/components/schemas/Object"
+                }
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CatalogOembedDto"
+                }
+              }
+            }
+          }
+        },
+        "summary": "",
+        "tags": [
+          "wordpress-catalog"
+        ]
+      }
+    },
+    "/api/v1/publishers/auth/device": {
+      "post": {
+        "operationId": "PublisherAuthController_device",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublisherDeviceInputDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublisherDeviceDto"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "wordpress-publisher-auth"
+        ]
+      }
+    },
+    "/api/v1/publishers/auth/token": {
+      "post": {
+        "operationId": "PublisherAuthController_token",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublisherTokenInputDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublisherTokenDto"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "wordpress-publisher-auth"
+        ]
+      }
+    },
+    "/api/v1/publishers/auth/status": {
+      "get": {
+        "operationId": "PublisherAuthController_status",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublisherStatusDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-auth"
+        ]
+      }
+    },
+    "/api/v1/publishers/auth/revoke": {
+      "post": {
+        "operationId": "PublisherAuthController_disconnect",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublisherOkDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-auth"
+        ]
+      }
+    },
+    "/api/v1/publishers/routes/imports": {
+      "post": {
+        "operationId": "PublisherLibraryController_import",
+        "parameters": [
+          {
+            "name": "X-TrailUp-Site-Id",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Site-Url",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Actor",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Edit-Others",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/PublisherImportInputDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublisherImportDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-library"
+        ]
+      }
+    },
+    "/api/v1/publishers/routes/imports/{id}": {
+      "get": {
+        "operationId": "PublisherLibraryController_importStatus",
+        "parameters": [
+          {
+            "name": "X-TrailUp-Site-Id",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Site-Url",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Actor",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Edit-Others",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublisherImportDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-library"
+        ]
+      }
+    },
+    "/api/v1/publishers/library": {
+      "get": {
+        "operationId": "PublisherLibraryController_list",
+        "parameters": [
+          {
+            "name": "X-TrailUp-Site-Id",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Site-Url",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Actor",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Edit-Others",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublisherLibraryDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-library"
+        ]
+      }
+    },
+    "/api/v1/publishers/maps/{id}": {
+      "get": {
+        "operationId": "PublisherLibraryController_getDraft",
+        "parameters": [
+          {
+            "name": "X-TrailUp-Site-Id",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Site-Url",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Actor",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Edit-Others",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublisherDraftDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-library"
+        ]
+      }
+    },
+    "/api/v1/publishers/maps/{id}/preview": {
+      "get": {
+        "operationId": "PublisherLibraryController_getPreview",
+        "parameters": [
+          {
+            "name": "X-TrailUp-Site-Id",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Site-Url",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Actor",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Edit-Others",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "image/png": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              },
+              "image/webp": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-library"
+        ]
+      }
+    },
+    "/api/v1/publishers/maps/{id}/publish": {
+      "post": {
+        "operationId": "PublisherLibraryController_publish",
+        "parameters": [
+          {
+            "name": "X-TrailUp-Site-Id",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Site-Url",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Actor",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Edit-Others",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublisherPublishDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublisherMapDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-library"
+        ]
+      }
+    },
+    "/api/v1/publishers/maps/{id}/disable": {
+      "post": {
+        "operationId": "PublisherLibraryController_disableMap",
+        "parameters": [
+          {
+            "name": "X-TrailUp-Site-Id",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Site-Url",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Actor",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-TrailUp-Edit-Others",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublisherOkDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "publisherBearer": []
+          }
+        ],
+        "tags": [
+          "wordpress-publisher-library"
+        ]
+      }
+    },
+    "/api/v1/embeds/publisher/{id}": {
+      "get": {
+        "operationId": "PublicPublisherEmbedsController_manifest",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublisherMapDto"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "wordpress-publisher-embeds"
+        ]
+      }
+    },
+    "/api/v1/embeds/publisher/{id}/geometry": {
+      "get": {
+        "operationId": "PublicPublisherEmbedsController_getGeometry",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublisherGeometryDto"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "wordpress-publisher-embeds"
+        ]
+      }
+    },
+    "/api/v1/embeds/publisher/{id}/gpx": {
+      "get": {
+        "operationId": "PublicPublisherEmbedsController_download",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/gpx+xml": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "wordpress-publisher-embeds"
+        ]
+      }
+    },
+    "/api/v1/embeds/publisher/{id}/preview": {
+      "get": {
+        "operationId": "PublicPublisherEmbedsController_getPreview",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "image/png": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              },
+              "image/webp": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "wordpress-publisher-embeds"
+        ]
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "PublisherReportDto": {
+        "type": "object",
+        "properties": {
+          "enabled": {
+            "type": "boolean"
+          },
+          "retentionDays": {
+            "type": "number"
+          },
+          "coverageStart": {
+            "type": "string"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PublisherUsageRowDto"
+            }
+          }
+        },
+        "required": [
+          "enabled",
+          "retentionDays",
+          "coverageStart",
+          "items"
+        ]
+      },
+      "PublisherUsageRowDto": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "enum": [
+              "catalog",
+              "publisher",
+              "collection"
+            ]
+          },
+          "mapId": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "apiRequests": {
+            "type": "number"
+          },
+          "clicks": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "source",
+          "mapId",
+          "title",
+          "apiRequests",
+          "clicks"
+        ]
+      },
+      "SubmitPublisherRouteDto": {
+        "type": "object",
+        "properties": {
+          "mapId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "revision": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "notes": {
+            "type": "string",
+            "maxLength": 2000
+          },
+          "confirmed": {
+            "type": "boolean",
+            "enum": [
+              true
+            ]
+          }
+        },
+        "required": [
+          "mapId",
+          "revision",
+          "notes",
+          "confirmed"
+        ]
+      },
+      "PublisherSubmissionDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "siteId": {
+            "type": "string"
+          },
+          "actorId": {
+            "type": "string"
+          },
+          "mapId": {
+            "type": "string"
+          },
+          "routeRevisionId": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "submitted",
+              "prepared",
+              "rejected"
+            ]
+          },
+          "createdAt": {
+            "type": "string"
+          },
+          "catalogRouteId": {
+            "type": "string",
+            "nullable": true
+          },
+          "decisionNote": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "required": [
+          "id",
+          "siteId",
+          "actorId",
+          "mapId",
+          "routeRevisionId",
+          "title",
+          "notes",
+          "status",
+          "createdAt",
+          "catalogRouteId",
+          "decisionNote"
+        ]
+      },
+      "PublisherSubmissionsDto": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PublisherSubmissionDto"
+            }
+          }
+        },
+        "required": [
+          "items"
+        ]
+      },
+      "PlannerLaunchDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "expiresAt": {
+            "type": "string"
+          },
+          "launchUrl": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "expiresAt",
+          "launchUrl"
+        ]
+      },
+      "PlannerStatusDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "expiresAt": {
+            "type": "string"
+          },
+          "importId": {
+            "type": "string",
+            "nullable": true
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "pending",
+              "completed",
+              "expired"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "expiresAt",
+          "importId",
+          "state"
+        ]
+      },
+      "CollectionInputDto": {
+        "type": "object",
+        "properties": {
+          "requestId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 120
+          },
+          "items": {
+            "minItems": 2,
+            "maxItems": 20,
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CollectionInputItemDto"
+            }
+          },
+          "expectedRevision": {
+            "type": "string",
+            "format": "uuid"
+          }
+        },
+        "required": [
+          "requestId",
+          "title",
+          "items"
+        ]
+      },
+      "CollectionInputItemDto": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "enum": [
+              "catalog",
+              "publisher"
+            ]
+          },
+          "sourceId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "color": {
+            "type": "string",
+            "enum": [
+              "#d97706",
+              "#2563eb",
+              "#16a34a",
+              "#dc2626",
+              "#9333ea",
+              "#0891b2",
+              "#db2777",
+              "#475569"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "maxLength": 64
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 240
+          }
+        },
+        "required": [
+          "source",
+          "sourceId",
+          "color",
+          "description"
+        ]
+      },
+      "CollectionDraftDto": {
+        "type": "object",
+        "properties": {
+          "mapId": {
+            "type": "string"
+          },
+          "revision": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "draft",
+              "published",
+              "disabled"
+            ]
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CollectionDraftItemDto"
+            }
+          }
+        },
+        "required": [
+          "mapId",
+          "revision",
+          "title",
+          "state",
+          "items"
+        ]
+      },
+      "CollectionDraftItemDto": {
+        "type": "object",
+        "properties": {
+          "itemId": {
+            "type": "string"
+          },
+          "position": {
+            "type": "number"
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "catalog",
+              "publisher"
+            ]
+          },
+          "sourceId": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "color": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string",
+            "maxLength": 64
+          },
+          "canonicalUrl": {
+            "type": "string"
+          },
+          "available": {
+            "type": "boolean"
+          },
+          "distanceM": {
+            "type": "number"
+          },
+          "durationMin": {
+            "type": "number"
+          },
+          "ascentM": {
+            "type": "number",
+            "nullable": true
+          },
+          "descentM": {
+            "type": "number",
+            "nullable": true
+          },
+          "gotPoints": {
+            "type": "number",
+            "nullable": true
+          }
+        },
+        "required": [
+          "itemId",
+          "position",
+          "source",
+          "sourceId",
+          "title",
+          "color",
+          "description",
+          "canonicalUrl",
+          "available",
+          "distanceM",
+          "durationMin",
+          "ascentM",
+          "descentM"
+        ]
+      },
+      "CollectionLibraryDto": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CollectionLibraryItemDto"
+            }
+          }
+        },
+        "required": [
+          "items"
+        ]
+      },
+      "CollectionLibraryItemDto": {
+        "type": "object",
+        "properties": {
+          "mapId": {
+            "type": "string"
+          },
+          "revision": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "draft",
+              "published",
+              "disabled"
+            ]
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CollectionDraftItemDto"
+            }
+          },
+          "canManage": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "mapId",
+          "revision",
+          "title",
+          "state",
+          "items",
+          "canManage"
+        ]
+      },
+      "PublisherPublishDto": {
+        "type": "object",
+        "properties": {
+          "downloadEnabled": {
+            "type": "boolean"
+          },
+          "revision": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "confirmed": {
+            "type": "boolean",
+            "enum": [
+              true
+            ]
+          }
+        },
+        "required": [
+          "revision",
+          "confirmed"
+        ]
+      },
+      "CollectionManifestDto": {
+        "type": "object",
+        "properties": {
+          "actionsUrl": {
+            "type": "string"
+          },
+          "schemaVersion": {
+            "type": "number",
+            "enum": [
+              1
+            ]
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "collection"
+            ]
+          },
+          "mapId": {
+            "type": "string"
+          },
+          "revision": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "static",
+              "interactive"
+            ]
+          },
+          "canonicalUrl": {
+            "type": "string"
+          },
+          "embedUrl": {
+            "type": "string"
+          },
+          "geometryUrl": {
+            "type": "string"
+          },
+          "preview": {
+            "$ref": "#/components/schemas/CatalogPreviewDto"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CollectionPublicItemDto"
+            }
+          }
+        },
+        "required": [
+          "schemaVersion",
+          "source",
+          "mapId",
+          "revision",
+          "title",
+          "mode",
+          "canonicalUrl",
+          "embedUrl",
+          "geometryUrl",
+          "preview",
+          "items"
+        ]
+      },
+      "CatalogPreviewDto": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "width": {
+            "type": "number"
+          },
+          "height": {
+            "type": "number"
+          },
+          "alt": {
+            "type": "string"
+          },
+          "attribution": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "url",
+          "width",
+          "height",
+          "alt",
+          "attribution"
+        ]
+      },
+      "CollectionPublicItemDto": {
+        "type": "object",
+        "properties": {
+          "itemId": {
+            "type": "string"
+          },
+          "position": {
+            "type": "number"
+          },
+          "title": {
+            "type": "string"
+          },
+          "color": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string",
+            "maxLength": 64
+          },
+          "available": {
+            "type": "boolean"
+          },
+          "distanceM": {
+            "type": "number"
+          },
+          "durationMin": {
+            "type": "number"
+          },
+          "ascentM": {
+            "type": "number",
+            "nullable": true
+          },
+          "descentM": {
+            "type": "number",
+            "nullable": true
+          },
+          "gotPoints": {
+            "type": "number",
+            "nullable": true
+          },
+          "canonicalUrl": {
+            "type": "string"
+          },
+          "geometryUrl": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "itemId",
+          "position",
+          "title",
+          "color",
+          "description",
+          "available",
+          "distanceM",
+          "durationMin",
+          "ascentM",
+          "descentM",
+          "canonicalUrl",
+          "geometryUrl"
+        ]
+      },
+      "CollectionGeometryDto": {
+        "type": "object",
+        "properties": {
+          "mapId": {
+            "type": "string"
+          },
+          "revision": {
+            "type": "string"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CollectionGeometryItemDto"
+            }
+          }
+        },
+        "required": [
+          "mapId",
+          "revision",
+          "items"
+        ]
+      },
+      "CollectionGeometryItemDto": {
+        "type": "object",
+        "properties": {
+          "itemId": {
+            "type": "string"
+          },
+          "available": {
+            "type": "boolean"
+          },
+          "color": {
+            "type": "string"
+          },
+          "geometry": {
+            "$ref": "#/components/schemas/CatalogLineGeometryDto"
+          },
+          "elevationProfile": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CatalogElevationPointDto"
+            }
+          }
+        },
+        "required": [
+          "itemId",
+          "available",
+          "color",
+          "geometry",
+          "elevationProfile"
+        ]
+      },
+      "CatalogLineGeometryDto": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "MultiLineString"
+            ]
+          },
+          "coordinates": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              }
+            }
+          }
+        },
+        "required": [
+          "type",
+          "coordinates"
+        ]
+      },
+      "CatalogElevationPointDto": {
+        "type": "object",
+        "properties": {
+          "distanceMFromStart": {
+            "type": "number"
+          },
+          "elevationM": {
+            "type": "number",
+            "nullable": true
+          }
+        },
+        "required": [
+          "distanceMFromStart",
+          "elevationM"
+        ]
+      },
+      "CatalogMetadataDto": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CatalogSummaryDto"
+            }
+          }
+        },
+        "required": [
+          "items"
+        ]
+      },
+      "CatalogSummaryDto": {
+        "type": "object",
+        "properties": {
+          "routeId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "title": {
+            "type": "string"
+          },
+          "regionCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "distanceM": {
+            "type": "number"
+          },
+          "durationMin": {
+            "type": "number"
+          },
+          "ascentM": {
+            "type": "number",
+            "nullable": true
+          },
+          "descentM": {
+            "type": "number",
+            "nullable": true
+          },
+          "gotPoints": {
+            "type": "number",
+            "nullable": true
+          },
+          "canonicalUrl": {
+            "type": "string"
+          },
+          "embedUrl": {
+            "type": "string"
+          },
+          "previewUrl": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string",
+            "nullable": true
+          },
+          "difficulty": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard"
+            ],
+            "nullable": true
+          },
+          "coverPhoto": {
+            "nullable": true,
+            "type": "object",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/CatalogCoverPhotoDto"
+              }
+            ]
+          }
+        },
+        "required": [
+          "routeId",
+          "title",
+          "regionCode",
+          "distanceM",
+          "durationMin",
+          "ascentM",
+          "descentM",
+          "canonicalUrl",
+          "embedUrl",
+          "previewUrl"
+        ]
+      },
+      "CatalogCoverPhotoDto": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "alt": {
+            "type": "string"
+          },
+          "caption": {
+            "type": "string",
+            "nullable": true
+          },
+          "attributionName": {
+            "type": "string",
+            "nullable": true
+          },
+          "attributionUrl": {
+            "type": "string",
+            "nullable": true
+          },
+          "sourceUrl": {
+            "type": "string",
+            "nullable": true
+          },
+          "licenseType": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "url",
+          "alt",
+          "caption",
+          "attributionName",
+          "attributionUrl",
+          "sourceUrl",
+          "licenseType"
+        ]
+      },
+      "Object": {
+        "type": "object",
+        "properties": {}
+      },
+      "CatalogSearchDto": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CatalogSummaryDto"
+            }
+          },
+          "limit": {
+            "type": "number"
+          },
+          "offset": {
+            "type": "number"
+          },
+          "hasMore": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "items",
+          "limit",
+          "offset",
+          "hasMore"
+        ]
+      },
+      "CatalogMapDto": {
+        "type": "object",
+        "properties": {
+          "routeId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "title": {
+            "type": "string"
+          },
+          "regionCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "distanceM": {
+            "type": "number"
+          },
+          "durationMin": {
+            "type": "number"
+          },
+          "ascentM": {
+            "type": "number",
+            "nullable": true
+          },
+          "descentM": {
+            "type": "number",
+            "nullable": true
+          },
+          "gotPoints": {
+            "type": "number",
+            "nullable": true
+          },
+          "canonicalUrl": {
+            "type": "string"
+          },
+          "embedUrl": {
+            "type": "string"
+          },
+          "previewUrl": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string",
+            "nullable": true
+          },
+          "difficulty": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard"
+            ],
+            "nullable": true
+          },
+          "coverPhoto": {
+            "nullable": true,
+            "type": "object",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/CatalogCoverPhotoDto"
+              }
+            ]
+          },
+          "actionsUrl": {
+            "type": "string"
+          },
+          "schemaVersion": {
+            "type": "number",
+            "enum": [
+              1
+            ]
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "catalog"
+            ]
+          },
+          "revision": {
+            "type": "string"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "interactive",
+              "static"
+            ]
+          },
+          "geometryUrl": {
+            "type": "string"
+          },
+          "preview": {
+            "$ref": "#/components/schemas/CatalogPreviewDto"
+          }
+        },
+        "required": [
+          "routeId",
+          "title",
+          "regionCode",
+          "distanceM",
+          "durationMin",
+          "ascentM",
+          "descentM",
+          "canonicalUrl",
+          "embedUrl",
+          "previewUrl",
+          "schemaVersion",
+          "source",
+          "revision",
+          "mode",
+          "geometryUrl",
+          "preview"
+        ]
+      },
+      "CatalogGeometryDto": {
+        "type": "object",
+        "properties": {
+          "routeId": {
+            "type": "string"
+          },
+          "revision": {
+            "type": "string"
+          },
+          "geometry": {
+            "$ref": "#/components/schemas/CatalogLineGeometryDto"
+          },
+          "elevationProfile": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CatalogElevationPointDto"
+            }
+          }
+        },
+        "required": [
+          "routeId",
+          "revision",
+          "geometry",
+          "elevationProfile"
+        ]
+      },
+      "CatalogOembedDto": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "rich"
+            ]
+          },
+          "provider_name": {
+            "type": "string"
+          },
+          "provider_url": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "width": {
+            "type": "number"
+          },
+          "height": {
+            "type": "number"
+          },
+          "html": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "version",
+          "type",
+          "provider_name",
+          "provider_url",
+          "title",
+          "width",
+          "height",
+          "html"
+        ]
+      },
+      "PublisherDeviceInputDto": {
+        "type": "object",
+        "properties": {
+          "client_id": {
+            "type": "string",
+            "enum": [
+              "trailup-wordpress"
+            ]
+          },
+          "site_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "site_url": {
+            "type": "string",
+            "maxLength": 2048
+          },
+          "site_name": {
+            "type": "string",
+            "maxLength": 120
+          }
+        },
+        "required": [
+          "client_id",
+          "site_id",
+          "site_url",
+          "site_name"
+        ]
+      },
+      "PublisherDeviceDto": {
+        "type": "object",
+        "properties": {
+          "device_code": {
+            "type": "string"
+          },
+          "user_code": {
+            "type": "string"
+          },
+          "verification_uri": {
+            "type": "string"
+          },
+          "verification_uri_complete": {
+            "type": "string"
+          },
+          "expires_in": {
+            "type": "number"
+          },
+          "interval": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "device_code",
+          "user_code",
+          "verification_uri",
+          "verification_uri_complete",
+          "expires_in",
+          "interval"
+        ]
+      },
+      "PublisherTokenInputDto": {
+        "type": "object",
+        "properties": {
+          "client_id": {
+            "type": "string",
+            "enum": [
+              "trailup-wordpress"
+            ]
+          },
+          "grant_type": {
+            "type": "string",
+            "enum": [
+              "urn:ietf:params:oauth:grant-type:device_code",
+              "refresh_token"
+            ]
+          },
+          "device_code": {
+            "type": "string"
+          },
+          "refresh_token": {
+            "type": "string"
+          },
+          "site_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "site_url": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "client_id",
+          "grant_type"
+        ]
+      },
+      "PublisherTokenDto": {
+        "type": "object",
+        "properties": {
+          "access_token": {
+            "type": "string"
+          },
+          "refresh_token": {
+            "type": "string"
+          },
+          "token_type": {
+            "type": "string",
+            "enum": [
+              "Bearer"
+            ]
+          },
+          "expires_in": {
+            "type": "number"
+          },
+          "scope": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "access_token",
+          "refresh_token",
+          "token_type",
+          "expires_in",
+          "scope"
+        ]
+      },
+      "PublisherStatusDto": {
+        "type": "object",
+        "properties": {
+          "connected": {
+            "type": "boolean",
+            "enum": [
+              true
+            ]
+          },
+          "siteId": {
+            "type": "string"
+          },
+          "workspaceId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "connected",
+          "siteId",
+          "workspaceId"
+        ]
+      },
+      "PublisherOkDto": {
+        "type": "object",
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "enum": [
+              true
+            ]
+          }
+        },
+        "required": [
+          "ok"
+        ]
+      },
+      "PublisherImportInputDto": {
+        "type": "object",
+        "properties": {
+          "file": {
+            "type": "string",
+            "format": "binary"
+          },
+          "idempotencyKey": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "targetMapId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "expectedRevision": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 120
+          }
+        },
+        "required": [
+          "file",
+          "idempotencyKey"
+        ]
+      },
+      "PublisherImportDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "pending",
+              "processing",
+              "completed",
+              "failed"
+            ]
+          },
+          "mapId": {
+            "type": "string",
+            "nullable": true
+          },
+          "failureCode": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "required": [
+          "id",
+          "status",
+          "mapId",
+          "failureCode"
+        ]
+      },
+      "PublisherLibraryDto": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PublisherLibraryItemDto"
+            }
+          }
+        },
+        "required": [
+          "items"
+        ]
+      },
+      "PublisherLibraryItemDto": {
+        "type": "object",
+        "properties": {
+          "downloadEnabled": {
+            "type": "boolean"
+          },
+          "mapId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "revision": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "distanceM": {
+            "type": "number"
+          },
+          "durationMin": {
+            "type": "number"
+          },
+          "ascentM": {
+            "type": "number",
+            "nullable": true
+          },
+          "descentM": {
+            "type": "number",
+            "nullable": true
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "draft",
+              "published",
+              "disabled"
+            ]
+          },
+          "canManage": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "mapId",
+          "revision",
+          "title",
+          "distanceM",
+          "durationMin",
+          "ascentM",
+          "descentM",
+          "state",
+          "canManage"
+        ]
+      },
+      "PublisherDraftDto": {
+        "type": "object",
+        "properties": {
+          "downloadEnabled": {
+            "type": "boolean"
+          },
+          "mapId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "revision": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "distanceM": {
+            "type": "number"
+          },
+          "durationMin": {
+            "type": "number"
+          },
+          "ascentM": {
+            "type": "number",
+            "nullable": true
+          },
+          "descentM": {
+            "type": "number",
+            "nullable": true
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "draft",
+              "published",
+              "disabled"
+            ]
+          }
+        },
+        "required": [
+          "mapId",
+          "revision",
+          "title",
+          "distanceM",
+          "durationMin",
+          "ascentM",
+          "descentM",
+          "state"
+        ]
+      },
+      "PublisherMapDto": {
+        "type": "object",
+        "properties": {
+          "downloadEnabled": {
+            "type": "boolean"
+          },
+          "mapId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "revision": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "distanceM": {
+            "type": "number"
+          },
+          "durationMin": {
+            "type": "number"
+          },
+          "ascentM": {
+            "type": "number",
+            "nullable": true
+          },
+          "descentM": {
+            "type": "number",
+            "nullable": true
+          },
+          "actionsUrl": {
+            "type": "string"
+          },
+          "schemaVersion": {
+            "type": "number",
+            "enum": [
+              1
+            ]
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "publisher"
+            ]
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "interactive",
+              "static"
+            ]
+          },
+          "canonicalUrl": {
+            "type": "string"
+          },
+          "embedUrl": {
+            "type": "string"
+          },
+          "geometryUrl": {
+            "type": "string"
+          },
+          "preview": {
+            "$ref": "#/components/schemas/CatalogPreviewDto"
+          },
+          "downloadUrl": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "mapId",
+          "revision",
+          "title",
+          "distanceM",
+          "durationMin",
+          "ascentM",
+          "descentM",
+          "schemaVersion",
+          "source",
+          "mode",
+          "canonicalUrl",
+          "embedUrl",
+          "geometryUrl",
+          "preview"
+        ]
+      },
+      "PublisherGeometryDto": {
+        "type": "object",
+        "properties": {
+          "mapId": {
+            "type": "string"
+          },
+          "revision": {
+            "type": "string"
+          },
+          "geometry": {
+            "$ref": "#/components/schemas/CatalogLineGeometryDto"
+          },
+          "elevationProfile": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CatalogElevationPointDto"
+            }
+          }
+        },
+        "required": [
+          "mapId",
+          "revision",
+          "geometry",
+          "elevationProfile"
+        ]
+      }
+    },
+    "securitySchemes": {
+      "publisherBearer": {
+        "scheme": "bearer",
+        "bearerFormat": "Opaque",
+        "type": "http",
+        "description": "Scoped WordPress publisher connection."
+      }
+    }
+  }
+}

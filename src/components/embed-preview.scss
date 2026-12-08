@@ -1,0 +1,46 @@
+.trailup-embed-preview {
+  container: trailup-preview / inline-size;
+  width: 100%;
+  margin: 0;
+  border: 1px solid #dcdcde;
+  border-radius: 6px;
+  background: #fff;
+  color: #1d2327;
+  overflow: hidden;
+}
+
+.trailup-embed-preview-canvas {
+  position: relative;
+  height: calc(
+    var(--preview-map-height) + var(--preview-details) + var(--preview-mobile-extra, 0px) - 2px
+  );
+
+  iframe {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    border: 0;
+  }
+}
+
+.trailup-embed-preview-overlay {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 24px;
+  background: #fff;
+}
+
+@container trailup-preview (max-width: 520px) {
+  .trailup-embed-preview-canvas {
+    --preview-mobile-extra: var(--preview-mobile-details);
+  }
+}

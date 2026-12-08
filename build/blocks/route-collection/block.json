@@ -1,0 +1,119 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "trailup/route-collection",
+  "version": "1.0.0",
+  "title": "TrailUp route collection",
+  "category": "embed",
+  "icon": "location-alt",
+  "description": "A collection of 2 to 20 TrailUp, GPX or planned routes.",
+  "textdomain": "trailup-maps",
+  "attributes": {
+    "source": {
+      "type": "string",
+      "default": "collection"
+    },
+    "sourceId": {
+      "type": "string",
+      "default": ""
+    },
+    "embedId": {
+      "type": "string",
+      "default": ""
+    },
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "previewId": {
+      "type": "number",
+      "default": 0
+    },
+    "canonicalUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "language": {
+      "type": "string",
+      "enum": [
+        "pl",
+        "en"
+      ],
+      "default": "pl"
+    },
+    "theme": {
+      "type": "string",
+      "enum": [
+        "auto",
+        "light",
+        "dark"
+      ],
+      "default": "light"
+    },
+    "height": {
+      "type": "number",
+      "enum": [
+        0,
+        350,
+        450,
+        550
+      ],
+      "default": 0
+    },
+    "showMetrics": {
+      "type": "boolean",
+      "default": true
+    },
+    "showProfile": {
+      "type": "boolean",
+      "default": true
+    },
+    "showCaption": {
+      "type": "boolean",
+      "default": false
+    },
+    "localMapId": {
+      "type": "number",
+      "default": 0
+    },
+    "previewUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "previewSrcSet": {
+      "type": "string",
+      "default": ""
+    },
+    "pendingUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "metrics": {
+      "type": "object",
+      "default": {}
+    },
+    "collectionItems": {
+      "type": "array",
+      "default": []
+    },
+    "showTitle": {
+      "type": "boolean",
+      "default": true
+    },
+    "alignment": {
+      "type": "string",
+      "enum": [
+        "left",
+        "center",
+        "right"
+      ],
+      "default": "center"
+    }
+  },
+  "supports": {
+    "html": false,
+    "inserter": false
+  },
+  "editorScript": "trailup-route-map-editor-script",
+  "editorStyle": "trailup-route-map-editor-style"
+}

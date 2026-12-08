@@ -1,0 +1,1749 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: TrailUp Maps 1.0.0\n"
+"mime-version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"x-generator: TrailUp gettext source extractor\n"
+"Language: pl_PL\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 "
+"|| n%100>14) ? 1 : 2);\n"
+
+#: src/components/collection-studio.tsx:397
+msgid "%d of 20 routes"
+msgstr "%d z 20 tras"
+
+#: src/components/collection-studio.tsx:283
+msgid "%d routes"
+msgstr "Liczba tras: %d"
+
+#: src/blocks/route-map/block.json:1
+msgid "A TrailUp catalog or own GPX route map."
+msgstr "Mapa trasy z katalogu TrailUp lub własnego pliku GPX."
+
+#: src/blocks/route-collection/block.json:1
+#: src/blocks/route-collection/index.ts:13
+msgid "A collection of 2 to 20 TrailUp, GPX or planned routes."
+msgstr "Kolekcja od 2 do 20 tras z TrailUp, plików GPX lub planera."
+
+#: src/blocks/route-map/index.ts:14
+msgid "A route or several route variants on one TrailUp map."
+msgstr "Jedna trasa lub kilka wariantów na mapie TrailUp."
+
+#: src/components/publisher-report.tsx:142
+msgid "API requests"
+msgstr "Żądania API"
+
+#: includes/Presentation/Editor/EditorBridge.php:24
+#: src/components/classic-picker.tsx:17
+msgid "Add TrailUp map"
+msgstr "Dodaj mapę TrailUp"
+
+#: src/blocks/route-map/edit.tsx:220
+msgid "Add a TrailUp link below the map"
+msgstr "Dodaj odnośnik do TrailUp pod mapą"
+
+#: src/components/collection-studio.tsx:395
+#: src/components/collection-studio.tsx:628
+msgid "Add a route"
+msgstr "Dodaj trasę"
+
+#: includes/Presentation/Admin/LibraryPage.php:18
+#: src/admin/index.tsx:30
+msgid "Add map"
+msgstr "Dodaj mapę"
+
+#: src/components/editor-map-chooser.tsx:116
+msgid "Add route variants"
+msgstr "Dodaj kilka wariantów"
+
+#: src/components/workflow.tsx:10
+msgid "Add routes"
+msgstr "Przygotowanie"
+
+#: src/components/collection-studio.tsx:645
+#: src/components/collection-studio.tsx:692
+msgid "Add to this map"
+msgstr "Dodaj do tej mapy"
+
+#: src/components/collection-studio.tsx:402
+msgid "Add your first route from the TrailUp catalog or your own routes."
+msgstr "Dodaj pierwszą trasę z katalogu TrailUp lub swoich tras."
+
+#: src/components/catalog-picker.tsx:356
+#: src/components/publisher-studio.tsx:181
+msgid "Add your own route"
+msgstr "Dodaj własną trasę"
+
+#: src/components/publisher-studio.tsx:183
+msgid ""
+"Add your trip to a post. Upload a GPX file or plan a route on the map, then "
+"review and share it."
+msgstr ""
+"Dodaj przebieg swojej wycieczki do wpisu. Wgraj plik GPX lub zaplanuj trasę "
+"na mapie, a następnie sprawdź ją i udostępnij."
+
+#: src/blocks/route-map/edit.tsx:308
+msgid "Adding map..."
+msgstr "Dodawanie mapy..."
+
+#: src/blocks/route-map/edit.tsx:160
+msgid "Additional settings"
+msgstr "Ustawienia dodatkowe"
+
+#: src/components/gpx-options.tsx:62
+msgid "Advanced GPX options"
+msgstr "Opcje zaawansowane GPX"
+
+#: src/blocks/route-map/edit.tsx:189
+msgid "Alignment is visible when the map is narrower than the content area."
+msgstr "Wyrównanie jest widoczne, gdy mapa jest węższa od obszaru wpisu."
+
+#: src/components/publisher-studio.tsx:360
+msgid "Allow readers to download a cleaned GPX"
+msgstr "Pozwól czytelnikom pobrać oczyszczony GPX"
+
+#: src/components/collection-studio.tsx:691
+msgid "Already added"
+msgstr "Już dodano"
+
+#: src/components/catalog-picker.tsx:206
+msgid "Already have a TrailUp link?"
+msgstr "Masz już link do mapy TrailUp?"
+
+#: includes/Presentation/Privacy/ErrorMessages.php:19
+msgid "Another request is refreshing the connection. Try again."
+msgstr "Trwa odświeżanie połączenia. Spróbuj ponownie."
+
+#: src/components/catalog-picker.tsx:233
+#: src/components/catalog-picker.tsx:247
+msgid "Any"
+msgstr "Dowolne"
+
+#: includes/Presentation/Blocks/MapRenderer.php:126
+#: src/components/route-metrics.tsx:23
+msgid "Ascent"
+msgstr "Podejścia"
+
+#: src/components/connection-panel.tsx:175
+msgid "Ask a blog administrator to connect the TrailUp account."
+msgstr "Poproś administratora bloga o połączenie konta TrailUp."
+
+#: includes/Presentation/Rest/CatalogController.php:166
+msgid "Ask a site administrator to enable the TrailUp map service."
+msgstr "Poproś administratora witryny o włączenie usługi map TrailUp."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:20
+msgid "Ask an administrator to connect the TrailUp account."
+msgstr "Poproś administratora o połączenie konta TrailUp."
+
+#: src/components/route-photo.tsx:46
+msgid "Author photo"
+msgstr "Zdjęcie autora"
+
+#: src/admin/index.tsx:84
+msgid "Automatic copying failed. Select and copy the shortcode manually."
+msgstr ""
+"Nie udało się skopiować automatycznie. Zaznacz i skopiuj shortcode ręcznie."
+
+#: src/components/publisher-report.tsx:108
+msgid "Awaiting editorial review"
+msgstr "Oczekuje na ocenę redakcji"
+
+#: src/components/collection-studio.tsx:613
+msgid "Back to editing"
+msgstr "Wróć do edycji"
+
+#: src/components/editor-map-chooser.tsx:53
+msgid "Back to map selection"
+msgstr "Wróć do wyboru mapy"
+
+#: src/components/publisher-studio.tsx:230
+msgid "Back to my routes"
+msgstr "Wróć do moich tras"
+
+#: src/components/collection-studio.tsx:356
+msgid "Back to saved maps"
+msgstr "Wróć do zapisanych map"
+
+#: src/components/collection-studio.tsx:626
+msgid "Back to variants"
+msgstr "Wróć do wariantów"
+
+#: src/components/collection-studio.tsx:40
+msgid "Blue"
+msgstr "Niebieski"
+
+#: src/components/publisher-report.tsx:110
+msgid "Catalog draft prepared"
+msgstr "Przygotowano szkic w katalogu"
+
+#: src/blocks/route-map/edit.tsx:196
+msgid "Center"
+msgstr "Na środku"
+
+#: src/components/collection-studio.tsx:709
+msgid ""
+"Changes since the last saved draft will be lost. Your previously shared map "
+"will stay unchanged."
+msgstr ""
+"Utracisz zmiany wprowadzone od ostatniego zapisu szkicu. Wcześniej "
+"udostępniona mapa pozostanie bez zmian."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:21
+msgid "Check the file, connection code or publication confirmation."
+msgstr "Sprawdź plik, kod połączenia lub potwierdzenie publikacji."
+
+#: src/components/connection-panel.tsx:75
+msgid "Checking connection..."
+msgstr "Sprawdzanie połączenia..."
+
+#: src/components/collection-studio.tsx:367
+msgid ""
+"Choose 2 to 20 routes. They stay separate; distances and times are not added "
+"together."
+msgstr ""
+"Wybierz od 2 do 20 tras. Każda pozostaje osobną trasą, a dystanse i czasy "
+"nie są sumowane."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:22
+msgid "Choose a GPX file and retry the import."
+msgstr "Wybierz plik GPX i ponów import."
+
+#: src/components/publisher-studio.tsx:257
+msgid ""
+"Choose a GPX file up to 10 MB. Importing saves a private draft; it does not "
+"publish the route."
+msgstr ""
+"Wybierz plik GPX o rozmiarze do 10 MB. Import zapisuje prywatny szkic trasy. "
+"Trasa będzie publiczna dopiero po jej udostępnieniu."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:23
+msgid "Choose a GPX file."
+msgstr "Wybierz plik GPX."
+
+#: src/blocks/route-map/edit.tsx:337
+msgid "Choose a TrailUp map"
+msgstr "Wybierz mapę TrailUp"
+
+#: src/blocks/route-map/edit.tsx:299
+msgid ""
+"Choose a TrailUp route, your own GPX or a collection. The map chooser opens "
+"in a separate window."
+msgstr ""
+"Wybierz trasę TrailUp, własny GPX lub kolekcję. Wybór mapy otworzy się w "
+"osobnym oknie."
+
+#: includes/Presentation/Admin/HelpPage.php:29
+msgid ""
+"Choose a catalog route or paste its TrailUp link. Gutenberg offers a TrailUp "
+"block; Classic Editor has an Add TrailUp map button."
+msgstr ""
+"Wybierz trasę z katalogu lub wklej jej adres z TrailUp. W Gutenbergu użyj "
+"bloku TrailUp, a w edytorze klasycznym przycisku Dodaj mapę TrailUp."
+
+#: src/components/catalog-picker.tsx:194
+msgid ""
+"Choose a route. Open Details to explore the route and map, then choose Use "
+"this map to confirm your selection. No TrailUp account is required."
+msgstr ""
+"Wybierz trasę. Przycisk „Szczegóły” otworzy informacje i mapę, a „Użyj tej "
+"mapy” zatwierdzi wybór. Nie potrzebujesz konta TrailUp."
+
+#: src/blocks/route-map/edit.tsx:295
+msgid "Choose a saved collection or prepare a new one in the map chooser."
+msgstr "Wybierz zapisaną kolekcję lub przygotuj nową w oknie wyboru mapy."
+
+#: src/components/local-library.tsx:87
+msgid "Choose a saved map. You can preview it in Details before choosing."
+msgstr ""
+"Wybierz zapisaną mapę. Przed wyborem możesz ją obejrzeć w oknie szczegółów."
+
+#: src/components/publisher-studio.tsx:217
+msgid ""
+"Choose a start, destination and stops in the TrailUp planner. Your route "
+"returns here for review."
+msgstr ""
+"Wybierz początek, cel i punkty pośrednie w planerze TrailUp. Gotowa trasa "
+"wróci tutaj do sprawdzenia."
+
+#: src/gpx/selection.ts:13
+msgid "Choose a valid GPX file."
+msgstr "Wybierz poprawny plik GPX."
+
+#: src/blocks/route-map/edit.tsx:143
+#: src/blocks/route-map/edit.tsx:318
+msgid "Choose map"
+msgstr "Wybierz mapę"
+
+#: src/components/collection-studio.tsx:654
+msgid ""
+"Choose one of your GPX or planned routes. Draft routes become public only "
+"when you share the completed map."
+msgstr ""
+"Wybierz swoją trasę z GPX lub planera. Trasy będące szkicami staną się "
+"publiczne dopiero po udostępnieniu gotowej mapy."
+
+#: src/components/publisher-studio.tsx:223
+msgid "Choose the planner"
+msgstr "Zaplanuj trasę"
+
+#: src/gpx/selection.ts:54
+msgid "Choose tracks and a valid point range."
+msgstr "Wybierz ślady i poprawny zakres punktów."
+
+#: src/components/connection-panel.tsx:131
+msgid ""
+"Compare this code and the blog address in TrailUp, then approve the "
+"connection."
+msgstr ""
+"Porównaj ten kod i adres bloga w TrailUp, a następnie zatwierdź połączenie."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:24
+msgid "Confirm that this route may be published."
+msgstr "Potwierdź, że możesz opublikować tę trasę."
+
+#: includes/Presentation/Admin/HelpPage.php:30
+msgid ""
+"Connect TrailUp once to import GPX, open the planner or create collections. "
+"Review the private draft and confirm before publishing."
+msgstr ""
+"Połącz TrailUp raz, aby importować GPX, korzystać z planera i tworzyć "
+"kolekcje. Sprawdź prywatny szkic i potwierdź publikację."
+
+#: src/components/connection-panel.tsx:154
+msgid ""
+"Connect once for this blog to import your own GPX routes. Public catalog "
+"maps do not require an account."
+msgstr ""
+"Połącz konto dla tego bloga, aby importować własne trasy GPX. Publiczne mapy "
+"katalogowe nie wymagają konta."
+
+#: src/components/connection-panel.tsx:172
+msgid "Connect with TrailUp"
+msgstr "Połącz z TrailUp"
+
+#: includes/Presentation/Admin/SettingsPage.php:53
+msgid ""
+"Connecting sends the blog URL, name and installation ID to TrailUp. Map "
+"management also sends your numeric WordPress user ID and permission to edit "
+"other authors' maps."
+msgstr ""
+"Połączenie przekazuje do TrailUp adres i nazwę bloga oraz identyfikator "
+"instalacji. Zarządzanie mapami przekazuje też liczbowy identyfikator "
+"użytkownika WordPressa i uprawnienie do edycji map innych autorów."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:25
+msgid "Connection code expired. Start a new connection."
+msgstr "Kod połączenia wygasł. Rozpocznij nowe połączenie."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:26
+msgid "Connection was declined or expired. Start again."
+msgstr "Połączenie zostało odrzucone lub wygasło. Zacznij ponownie."
+
+#: src/admin/index.tsx:78
+msgid "Copied!"
+msgstr "Skopiowano!"
+
+#: src/components/collection-studio.tsx:194
+msgid "Copy"
+msgstr "kopia"
+
+#: src/admin/index.tsx:78
+msgid "Copy shortcode"
+msgstr "Kopiuj shortcode"
+
+#: src/components/editor-map-chooser.tsx:61
+msgid "Create a copy for this post"
+msgstr "Utwórz kopię dla tego wpisu"
+
+#: src/components/collection-studio.tsx:251
+#: src/components/collection-studio.tsx:364
+msgid "Create a map with several routes"
+msgstr "Utwórz mapę z kilkoma trasami"
+
+#: src/components/collection-studio.tsx:269
+msgid ""
+"Create a map, add 2 to 20 routes and review the result before sharing it in "
+"a post."
+msgstr ""
+"Utwórz mapę, dodaj od 2 do 20 tras i sprawdź podgląd przed udostępnieniem "
+"jej we wpisie."
+
+#: src/components/planner-launcher.tsx:41
+msgid "Create a route in the planner"
+msgstr "Utwórz trasę w planerze"
+
+#: src/components/editor-map-chooser.tsx:101
+#: src/components/editor-map-chooser.tsx:103
+msgid "Create map"
+msgstr "Utwórz mapę"
+
+#: includes/Presentation/Blocks/MapRenderer.php:127
+#: src/components/route-metrics.tsx:29
+msgid "Descent"
+msgstr "Zejścia"
+
+#: src/components/catalog-suggestion.tsx:41
+msgid "Describe the destination, purpose and why this trip is distinct"
+msgstr "Opisz cel wycieczki i wyjaśnij, co ją wyróżnia"
+
+#: src/blocks/route-map/preview.tsx:43
+msgid "Desktop"
+msgstr "Komputer"
+
+#: src/components/collection-studio.tsx:301
+#: src/components/map-card.tsx:46
+#: src/components/publisher-studio.tsx:429
+msgid "Details"
+msgstr "Szczegóły"
+
+#: src/components/catalog-picker.tsx:230
+#: src/components/map-details.tsx:85
+msgid "Difficulty"
+msgstr "Trudność"
+
+#: src/components/collection-studio.tsx:317
+#: src/components/publisher-studio.tsx:468
+#: src/components/workflow.tsx:94
+msgid "Disable public map"
+msgstr "Wyłącz publiczną mapę"
+
+#: src/components/workflow.tsx:55
+msgid "Disable this map?"
+msgstr "Wyłączyć tę mapę?"
+
+#: src/components/workflow.tsx:37
+msgid "Disabled"
+msgstr "Wyłączona"
+
+#: src/blocks/route-map/edit.tsx:356
+#: src/components/collection-studio.tsx:726
+msgid "Discard changes"
+msgstr "Odrzuć zmiany"
+
+#: src/components/collection-studio.tsx:705
+msgid "Discard unsaved changes?"
+msgstr "Odrzucić niezapisane zmiany?"
+
+#: src/components/connection-panel.tsx:123
+msgid "Disconnect TrailUp"
+msgstr "Odłącz TrailUp"
+
+#: src/components/connection-panel.tsx:106
+msgid "Disconnecting stops management and keeps published maps available."
+msgstr "Odłączenie blokuje zarządzanie. Opublikowane mapy pozostaną dostępne."
+
+#: includes/Presentation/Blocks/MapRenderer.php:122
+msgid "Distance"
+msgstr "Dystans"
+
+#: src/components/workflow.tsx:34
+msgid "Draft"
+msgstr "Szkic"
+
+#: src/components/local-library.tsx:183
+msgid "Duplicate local reference"
+msgstr "Duplikuj lokalną mapę"
+
+#: src/components/catalog-picker.tsx:234
+#: src/components/map-details.tsx:87
+msgid "Easy"
+msgstr "Łatwa"
+
+#: src/components/collection-studio.tsx:312
+#: src/components/collection-studio.tsx:331
+#: src/components/collection-studio.tsx:363
+msgid "Edit map"
+msgstr "Edytuj mapę"
+
+#: src/blocks/route-map/edit.tsx:267
+msgid "Edit route"
+msgstr "Edytuj trasę"
+
+#: src/blocks/route-map/edit.tsx:266
+msgid "Edit variants"
+msgstr "Edytuj warianty"
+
+#: src/components/publisher-report.tsx:99
+msgid "Editorial feedback"
+msgstr "Odpowiedź redakcji"
+
+#: trailup-maps.php:1
+msgid "Embed TrailUp hiking maps, your GPX routes and route collections."
+msgstr "Osadzaj mapy szlaków TrailUp, własne trasy GPX i kolekcje wycieczek."
+
+#: src/components/catalog-picker.tsx:317
+msgid ""
+"Enable the TrailUp service to browse public routes. No TrailUp account is "
+"required."
+msgstr ""
+"Włącz usługę TrailUp, aby przeglądać publiczne trasy. Konto TrailUp nie jest "
+"wymagane."
+
+#: src/blocks/route-map/edit.tsx:325
+msgid "Enable the TrailUp service to preview this widget."
+msgstr "Włącz usługę TrailUp, aby zobaczyć podgląd widgetu."
+
+#: includes/Presentation/Admin/SettingsPage.php:57
+msgid "Enable the external TrailUp map service"
+msgstr "Włącz zewnętrzną usługę map TrailUp"
+
+#: src/components/connection-panel.tsx:68
+msgid "Enable the external TrailUp service before connecting the account."
+msgstr "Przed połączeniem konta włącz zewnętrzną usługę TrailUp."
+
+#: includes/Presentation/Admin/HelpPage.php:28
+msgid ""
+"Enable the external service in Settings. Public catalog maps work without an "
+"account."
+msgstr ""
+"Włącz zewnętrzną usługę w ustawieniach. Publiczne mapy z katalogu działają "
+"bez konta."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:27
+msgid "Enter a map title."
+msgstr "Podaj nazwę mapy."
+
+#: includes/Presentation/Blocks/MapRenderer.php:123
+msgid "Estimated time"
+msgstr "Szacowany czas"
+
+#: src/components/catalog-picker.tsx:191
+#: src/components/catalog-picker.tsx:346
+msgid "Find a TrailUp route"
+msgstr "Znajdź trasę TrailUp"
+
+#: src/components/local-library.tsx:123
+msgid ""
+"Find a TrailUp route, import a GPX file or create a route in the planner. "
+"Saved maps will appear here."
+msgstr ""
+"Znajdź trasę TrailUp, zaimportuj plik GPX lub utwórz trasę w planerze. "
+"Zapisane mapy pojawią się tutaj."
+
+#: src/components/catalog-picker.tsx:198
+msgid ""
+"Find a route for your post. Open Details to explore the route and map, then "
+"choose Use this map to get a shortcode. No TrailUp account is required."
+msgstr ""
+"Znajdź trasę do swojego wpisu. Kliknij „Szczegóły”, aby zobaczyć opis i "
+"mapę, a następnie „Użyj tej mapy”, aby otrzymać shortcode. Nie potrzebujesz "
+"konta TrailUp."
+
+#: src/components/publisher-studio.tsx:440
+msgid "Finish preparation"
+msgstr "Dokończ przygotowanie"
+
+#: src/components/collection-studio.tsx:330
+msgid "Finish preparing"
+msgstr "Dokończ przygotowanie"
+
+#: src/components/gpx-options.tsx:95
+msgid "First point to keep"
+msgstr "Pierwszy punkt do zachowania"
+
+#: src/components/collection-studio.tsx:446
+msgid "For example: From Wolosate. Leave empty to use the full route title."
+msgstr "Np. Z Wołosatego. Pozostaw puste, aby użyć pełnego tytułu trasy."
+
+#: src/components/collection-studio.tsx:375
+msgid "For example: Three weekend hikes in the Bieszczady"
+msgstr "Na przykład: Trzy wycieczki na weekend w Bieszczadach"
+
+#: src/gpx/selection.ts:10
+msgid "GPX entities and external declarations are not allowed."
+msgstr "Encje i deklaracje zewnętrzne nie są dozwolone w GPX."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:28
+msgid "GPX exceeds the file or point limit."
+msgstr "Plik GPX przekracza limit rozmiaru lub liczby punktów."
+
+#: src/components/publisher-studio.tsx:265
+msgid "GPX file"
+msgstr "Plik GPX"
+
+#: src/gpx/selection.ts:34
+msgid "GPX may contain at most 100000 points."
+msgstr "Plik GPX może zawierać najwyżej 100 000 punktów."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:29
+#: src/components/publisher-studio.tsx:276
+msgid "GPX must be no larger than 10 MB."
+msgstr "Plik GPX nie może być większy niż 10 MB."
+
+#: src/gpx/selection.ts:37
+msgid "GPX must contain a track or route with at least two points."
+msgstr "Plik GPX musi zawierać ślad lub trasę z co najmniej dwoma punktami."
+
+#: src/components/collection-studio.tsx:46
+msgid "Gray"
+msgstr "Szary"
+
+#: src/components/collection-studio.tsx:41
+msgid "Green"
+msgstr "Zielony"
+
+#: src/components/catalog-picker.tsx:236
+#: src/components/map-details.tsx:90
+msgid "Hard"
+msgstr "Trudna"
+
+#: src/components/publisher-studio.tsx:204
+msgid ""
+"Have a route from your watch or an app? Choose its GPX file from your device."
+msgstr ""
+"Masz trasę zapisaną w zegarku lub aplikacji? Wybierz plik GPX z urządzenia."
+
+#: includes/Presentation/Admin/HelpPage.php:17
+msgid "Help"
+msgstr "Pomoc"
+
+#: src/components/catalog-suggestion.tsx:50
+msgid ""
+"I can share this route with the editorial team for review and possible "
+"catalog publication."
+msgstr ""
+"Mam prawo przekazać tę trasę redakcji do oceny i ewentualnej publikacji w "
+"katalogu."
+
+#: src/components/collection-studio.tsx:578
+msgid ""
+"I have permission to publish all selected routes and want to make this "
+"collection public."
+msgstr ""
+"Mam prawo opublikować wszystkie wybrane trasy i chcę udostępnić tę kolekcję "
+"publicznie."
+
+#: src/components/publisher-studio.tsx:352
+msgid ""
+"I have the right to publish this route and want to make its geometry public."
+msgstr ""
+"Mam prawo opublikować tę trasę i chcę udostępnić jej przebieg publicznie."
+
+#: includes/Presentation/Admin/SettingsPage.php:36
+msgid ""
+"If the site administrator enables TrailUp maps, the map player and map "
+"resources are loaded from TrailUp when a map approaches the visible part of "
+"an article. The reader IP address, the declared site host and a map instance "
+"identifier are transmitted to deliver the map. No article path or account "
+"token is included by the plugin. The plugin does not send analytics events. "
+"Pairing sends the blog URL, name and installation ID; map management sends "
+"the numeric WordPress user ID and permission to edit other authors' maps."
+msgstr ""
+"Jeśli administrator włączy mapy TrailUp, odtwarzacz i zasoby mapy są "
+"pobierane z TrailUp, gdy mapa zbliża się do widocznej części artykułu. Do "
+"dostarczenia mapy przesyłany jest adres IP czytelnika, zadeklarowana domena "
+"witryny i identyfikator osadzenia. Wtyczka nie dołącza ścieżki artykułu ani "
+"tokenu konta. Nie wysyła zdarzeń analitycznych. Połączenie przekazuje adres "
+"i nazwę bloga oraz identyfikator instalacji; zarządzanie mapami przekazuje "
+"liczbowy identyfikator użytkownika WordPressa i uprawnienie do edycji map "
+"innych autorów."
+
+#: src/components/publisher-studio.tsx:322
+msgid "Import and preview"
+msgstr "Wgraj i pokaż podgląd"
+
+#: src/admin/index.tsx:53
+msgid ""
+"In Gutenberg, add a TrailUp map block and choose this map from the map "
+"library. In Classic Editor or Elementor, paste the shortcode below."
+msgstr ""
+"W Gutenbergu dodaj blok mapy TrailUp i wybierz tę mapę z biblioteki map. W "
+"edytorze klasycznym lub Elementorze wklej poniższy shortcode."
+
+#: src/components/editor-map-chooser.tsx:128
+msgid "Insert map"
+msgstr "Wstaw mapę"
+
+#: includes/Presentation/Privacy/ErrorMessages.php:30
+msgid "Invalid catalog canonical URL."
+msgstr "Nieprawidłowy adres kanoniczny trasy katalogowej."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:31
+msgid "Invalid catalog metrics."
+msgstr "Nieprawidłowe parametry trasy katalogowej."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:32
+msgid "Invalid catalog response shape."
+msgstr "Nieprawidłowy format odpowiedzi katalogu."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:33
+msgid "Invalid catalog response."
+msgstr "Nieprawidłowa odpowiedź katalogu."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:34
+msgid "Invalid connection response."
+msgstr "Nieprawidłowa odpowiedź usługi połączenia."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:35
+msgid "Invalid embed identifier."
+msgstr "Nieprawidłowy identyfikator osadzenia."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:36
+msgid "Invalid map display settings."
+msgstr "Nieprawidłowe ustawienia wyświetlania mapy."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:37
+msgid "Invalid public map reference."
+msgstr "Nieprawidłowe wskazanie publicznej mapy."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:38
+msgid "Invalid publisher identifier."
+msgstr "Nieprawidłowy identyfikator zasobu wydawcy."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:39
+msgid "Invalid publisher map response."
+msgstr "Nieprawidłowa odpowiedź usługi map wydawcy."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:40
+msgid "Invalid publisher request."
+msgstr "Nieprawidłowe żądanie do usługi wydawcy."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:41
+msgid "Invalid publisher response."
+msgstr "Nieprawidłowa odpowiedź usługi wydawcy."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:42
+msgid "Invalid publisher token response."
+msgstr "Nieprawidłowa odpowiedź autoryzacji wydawcy."
+
+#: src/gpx/selection.ts:91
+msgid "Keep at least two points in one segment."
+msgstr "Pozostaw co najmniej dwa punkty w jednym odcinku."
+
+#: src/blocks/route-map/edit.tsx:344
+#: src/components/collection-studio.tsx:716
+msgid "Keep editing"
+msgstr "Kontynuuj edycję"
+
+#: src/components/workflow.tsx:76
+msgid "Keep map available"
+msgstr "Pozostaw mapę dostępną"
+
+#: src/blocks/route-map/edit.tsx:162
+msgid "Language"
+msgstr "Język"
+
+#: src/components/gpx-options.tsx:102
+msgid "Last point to keep"
+msgstr "Ostatni punkt do zachowania"
+
+#: src/blocks/route-map/edit.tsx:342
+msgid "Leave this form? Unsaved changes will be lost."
+msgstr "Opuścić formularz? Niezapisane zmiany zostaną utracone."
+
+#: src/blocks/route-map/edit.tsx:195
+msgid "Left"
+msgstr "Do lewej"
+
+#: src/components/route-photo.tsx:48
+msgid "Licensed photo"
+msgstr "Zdjęcie na licencji"
+
+#: src/components/publisher-report.tsx:143
+msgid "Link transitions"
+msgstr "Przejścia z linków"
+
+#: includes/Presentation/Blocks/MapRenderer.php:115
+msgid "Loading map"
+msgstr "Wczytywanie mapy"
+
+#: src/components/embed-preview.tsx:113
+msgid "Loading map..."
+msgstr "Wczytywanie mapy..."
+
+#: src/components/collection-studio.tsx:262
+#: src/components/local-library.tsx:111
+#: src/components/publisher-studio.tsx:397
+msgid "Loading maps..."
+msgstr "Wczytywanie map..."
+
+#: src/components/map-details.tsx:68
+msgid "Loading route details..."
+msgstr "Wczytywanie szczegółów trasy..."
+
+#: src/components/catalog-picker.tsx:261
+msgid "Loading routes..."
+msgstr "Wczytywanie tras..."
+
+#: src/components/publisher-report.tsx:77
+msgid "Loading..."
+msgstr "Wczytywanie..."
+
+#: includes/Presentation/Admin/HelpPage.php:35
+#: includes/Presentation/Admin/SettingsPage.php:60
+msgid "Local diagnostics"
+msgstr "Diagnostyka lokalna"
+
+#: src/components/local-library.tsx:208
+msgid "Local map title"
+msgstr "Lokalna nazwa mapy"
+
+#: includes/Presentation/Privacy/ErrorMessages.php:43
+msgid "Local map unavailable."
+msgstr "Lokalna mapa jest niedostępna."
+
+#: src/components/publisher-report.tsx:141
+msgid "Map"
+msgstr "Mapa"
+
+#: src/components/collection-studio.tsx:309
+#: src/components/local-library.tsx:179
+msgid "Map actions"
+msgstr "Więcej opcji mapy"
+
+#: src/blocks/route-map/edit.tsx:188
+msgid "Map alignment"
+msgstr "Wyrównanie mapy"
+
+#: src/blocks/route-map/edit.tsx:186
+msgid "Map appearance"
+msgstr "Wygląd mapy"
+
+#: src/blocks/route-map/edit.tsx:173
+msgid "Map height"
+msgstr "Wysokość mapy"
+
+#: includes/Infrastructure/Persistence/WordPressMapLibrary.php:21
+#: includes/Presentation/Admin/LibraryPage.php:19
+#: src/admin/index.tsx:23
+#: src/components/catalog-picker.tsx:349
+#: src/components/editor-map-chooser.tsx:92
+#: src/components/local-library.tsx:84
+msgid "Map library"
+msgstr "Biblioteka map"
+
+#: src/components/workflow.tsx:15
+msgid "Map preparation"
+msgstr "Przygotowanie mapy"
+
+#: src/admin/index.tsx:59
+msgid "Map shortcode"
+msgstr "Shortcode mapy"
+
+#: src/components/collection-studio.tsx:374
+msgid "Map title"
+msgstr "Nazwa mapy"
+
+#: includes/Presentation/Blocks/MapRenderer.php:163
+#: src/blocks/route-map/preview.tsx:72
+#: src/blocks/route-map/save.tsx:66
+msgid "Map:"
+msgstr "Mapa:"
+
+#: includes/Presentation/Admin/HelpPage.php:31
+msgid ""
+"Maps load automatically near the reader viewport. If the service is "
+"unavailable, the local image remains visible."
+msgstr ""
+"Mapy wczytują się automatycznie w pobliżu widocznej części strony. Jeśli "
+"usługa jest niedostępna, pozostaje lokalny obraz mapy."
+
+#: src/components/local-library.tsx:91
+msgid ""
+"Maps saved on this site, including routes used in posts and pages. Check "
+"where a map is embedded or copy its shortcode to use it elsewhere."
+msgstr ""
+"Tutaj znajdziesz zapisane mapy oraz trasy używane we wpisach i na stronach. "
+"Sprawdź, gdzie mapa jest osadzona, lub skopiuj shortcode, aby użyć jej w "
+"kolejnym miejscu."
+
+#: includes/Presentation/Admin/SettingsPage.php:50
+msgid ""
+"Maps use the external TrailUp service. Enabling it allows automatic loading "
+"near the viewport and transmits the reader IP address, site host and map "
+"instance identifier to TrailUp. No TrailUp account is needed for catalog "
+"maps."
+msgstr ""
+"Mapy korzystają z zewnętrznej usługi TrailUp. Jej włączenie pozwala "
+"automatycznie wczytywać mapy w pobliżu widocznej części strony i przekazuje "
+"do TrailUp adres IP czytelnika, domenę witryny oraz identyfikator osadzenia. "
+"Mapy katalogowe nie wymagają konta TrailUp."
+
+#: src/components/catalog-picker.tsx:244
+msgid "Maximum duration"
+msgstr "Maksymalny czas"
+
+#: includes/Presentation/Privacy/ErrorMessages.php:44
+msgid "Missing catalog preview."
+msgstr "Brak podglądu mapy katalogowej."
+
+#: src/components/catalog-picker.tsx:235
+#: src/components/map-details.tsx:89
+msgid "Moderate"
+msgstr "Średnia"
+
+#: src/components/publisher-studio.tsx:447
+msgid "More route actions"
+msgstr "Więcej działań trasy"
+
+#: src/components/collection-studio.tsx:429
+msgid "Move down"
+msgstr "Przesuń w dół"
+
+#: src/components/collection-studio.tsx:424
+msgid "Move up"
+msgstr "Przesuń w górę"
+
+#: src/components/catalog-picker.tsx:360
+msgid "Multiple routes on one map"
+msgstr "Kilka tras na jednej mapie"
+
+#: src/components/collection-studio.tsx:637
+#: src/components/publisher-studio.tsx:389
+msgid "My routes"
+msgstr "Moje trasy"
+
+#: src/components/catalog-picker.tsx:303
+#: src/components/local-library.tsx:260
+msgid "Next"
+msgstr "Następna"
+
+#: includes/Presentation/Admin/HelpPage.php:35
+msgid ""
+"No account tokens, GPX files or article URLs are included in diagnostics or "
+"sent automatically."
+msgstr ""
+"Diagnostyka nie zawiera tokenów konta, plików GPX ani adresów artykułów. "
+"Dane te nie są wysyłane automatycznie."
+
+#: src/components/local-library.tsx:233
+msgid ""
+"No editable posts reference this map. Existing content is indexed when saved."
+msgstr ""
+"Nie znaleziono wpisów z tą mapą, które możesz edytować. Istniejąca treść "
+"jest indeksowana podczas zapisywania."
+
+#: src/components/publisher-report.tsx:113
+msgid "No feedback yet"
+msgstr "Brak odpowiedzi"
+
+#: src/components/local-library.tsx:119
+msgid "No maps match this search."
+msgstr "Nie znaleziono map pasujących do wyszukiwania."
+
+#: src/components/collection-studio.tsx:661
+msgid ""
+"No own routes are available yet. Add a GPX or planned route in Add your own "
+"route first."
+msgstr ""
+"Nie masz jeszcze własnych tras do wyboru. Najpierw wgraj plik GPX lub użyj "
+"planera w zakładce „Dodaj własną trasę”."
+
+#: src/components/catalog-picker.tsx:282
+msgid "No published routes match these filters."
+msgstr "Żadna opublikowana trasa nie pasuje do wybranych filtrów."
+
+#: src/components/route-photo.tsx:30
+msgid "No route photo"
+msgstr "Brak zdjęcia trasy"
+
+#: src/components/publisher-report.tsx:84
+msgid "No routes submitted yet"
+msgstr "Nie masz jeszcze zgłoszonych tras"
+
+#: src/components/publisher-report.tsx:111
+msgid "Not accepted"
+msgstr "Odrzucono"
+
+#: includes/Presentation/Privacy/ErrorMessages.php:18
+msgid "Not enough server memory to import this GPX. Try a smaller file."
+msgstr ""
+"Za mało pamięci serwera do importu tego pliku GPX. Spróbuj przesłać mniejszy "
+"plik."
+
+#: src/components/planner-launcher.tsx:76
+msgid "Open TrailUp planner"
+msgstr "Otwórz planer TrailUp"
+
+#: src/components/connection-panel.tsx:140
+msgid "Open TrailUp to approve"
+msgstr "Otwórz TrailUp, aby zatwierdzić"
+
+#: src/components/map-details.tsx:151
+msgid "Open in TrailUp"
+msgstr "Otwórz w TrailUp"
+
+#: src/components/planner-launcher.tsx:86
+msgid "Open planner in a new tab"
+msgstr "Otwórz planer w nowej karcie"
+
+#: src/blocks/route-map/edit.tsx:328
+#: src/components/catalog-picker.tsx:323
+msgid "Open settings"
+msgstr "Otwórz ustawienia"
+
+#: includes/Presentation/Privacy/ErrorMessages.php:45
+msgid "OpenSSL is required to connect TrailUp."
+msgstr "Połączenie z TrailUp wymaga rozszerzenia OpenSSL."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:46
+msgid "OpenSSL is required to connect the TrailUp account."
+msgstr "Połączenie konta TrailUp wymaga rozszerzenia OpenSSL."
+
+#: src/components/collection-studio.tsx:39
+msgid "Orange"
+msgstr "Pomarańczowy"
+
+#: src/components/route-photo.tsx:44
+msgid "Own photo"
+msgstr "Zdjęcie własne"
+
+#: src/blocks/route-map/edit.tsx:77
+#: src/components/local-library.tsx:150
+msgid "Own route"
+msgstr "Własna trasa"
+
+#: src/components/catalog-picker.tsx:289
+#: src/components/local-library.tsx:246
+msgid "Page"
+msgstr "Strona"
+
+#: src/components/catalog-picker.tsx:354
+msgid "Paste a TrailUp link"
+msgstr "Wklej link TrailUp"
+
+#: src/blocks/route-map/preview.tsx:46
+msgid "Phone"
+msgstr "Telefon"
+
+#: src/components/map-details.tsx:111
+#: src/components/route-photo.tsx:23
+msgid "Photo"
+msgstr "Zdjęcie"
+
+#: src/components/map-details.tsx:120
+msgid "Photo source"
+msgstr "Źródło zdjęcia"
+
+#: src/components/route-photo.tsx:30
+msgid "Photo unavailable"
+msgstr "Zdjęcie niedostępne"
+
+#: src/components/collection-studio.tsx:45
+msgid "Pink"
+msgstr "Różowy"
+
+#: src/components/editor-map-chooser.tsx:112
+#: src/components/publisher-studio.tsx:215
+msgid "Plan a route on the map"
+msgstr "Zaplanuj trasę na mapie"
+
+#: src/components/planner-launcher.tsx:60
+msgid "Preparing the TrailUp planner..."
+msgstr "Przygotowywanie planera TrailUp..."
+
+#: src/components/publisher-studio.tsx:331
+msgid "Preparing your route and map preview. Please wait."
+msgstr "Przygotowujemy trasę i podgląd mapy. Poczekaj chwilę."
+
+#: src/components/workflow.tsx:11
+msgid "Preview"
+msgstr "Podgląd"
+
+#: src/blocks/route-map/preview.tsx:40
+msgid "Preview size"
+msgstr "Rozmiar podglądu"
+
+#: src/blocks/route-map/edit.tsx:152
+#: src/blocks/route-map/edit.tsx:280
+msgid "Preview widget"
+msgstr "Podgląd widgetu"
+
+#: src/components/catalog-picker.tsx:296
+#: src/components/local-library.tsx:253
+msgid "Previous"
+msgstr "Poprzednia"
+
+#: src/components/catalog-picker.tsx:159
+msgid "Public TrailUp route link"
+msgstr "Link do publicznej trasy TrailUp"
+
+#: includes/Presentation/Admin/SettingsPage.php:49
+msgid ""
+"Public catalog maps work without a TrailUp account. Importing your GPX "
+"requires connecting the TrailUp account. A connected blog library also "
+"supports the planner and route collections."
+msgstr ""
+"Publiczne mapy z katalogu działają bez konta TrailUp. Import własnych GPX "
+"wymaga połączenia konta. Połączona biblioteka bloga obsługuje także planer i "
+"kolekcje tras."
+
+#: src/components/collection-studio.tsx:43
+msgid "Purple"
+msgstr "Fioletowy"
+
+#: src/components/workflow.tsx:36
+msgid "Ready to embed"
+msgstr "Gotowa do osadzenia"
+
+#: includes/Presentation/Privacy/ErrorMessages.php:47
+msgid "Reconnect the TrailUp account."
+msgstr "Połącz ponownie konto TrailUp."
+
+#: src/components/collection-studio.tsx:42
+msgid "Red"
+msgstr "Czerwony"
+
+#: src/components/collection-studio.tsx:258
+#: src/components/publisher-report.tsx:71
+#: src/components/publisher-studio.tsx:391
+msgid "Refresh"
+msgstr "Odśwież"
+
+#: src/components/catalog-picker.tsx:221
+msgid "Region"
+msgstr "Region"
+
+#: src/components/collection-studio.tsx:434
+msgid "Remove route"
+msgstr "Usuń trasę"
+
+#: src/components/local-library.tsx:190
+#: src/components/local-library.tsx:204
+msgid "Rename local map"
+msgstr "Zmień lokalną nazwę"
+
+#: src/components/publisher-studio.tsx:451
+msgid "Replace GPX"
+msgstr "Zastąp GPX"
+
+#: src/blocks/route-map/edit.tsx:143
+#: src/blocks/route-map/edit.tsx:277
+msgid "Replace map"
+msgstr "Zastąp mapę"
+
+#: src/components/publisher-studio.tsx:242
+msgid "Replace the route file"
+msgstr "Zastąp plik trasy"
+
+#: src/blocks/route-map/edit.tsx:176
+msgid "Responsive (recommended)"
+msgstr "Responsywna (zalecana)"
+
+#: src/components/publisher-studio.tsx:441
+#: src/components/publisher-studio.tsx:463
+msgid "Review draft"
+msgstr "Przejrzyj szkic"
+
+#: src/blocks/route-map/edit.tsx:197
+msgid "Right"
+msgstr "Do prawej"
+
+#: src/components/publisher-report.tsx:97
+msgid "Route"
+msgstr "Trasa"
+
+#: src/blocks/route-map/edit.tsx:75
+msgid "Route collection"
+msgstr "Kolekcja tras"
+
+#: src/components/collection-studio.tsx:469
+#: src/components/collection-studio.tsx:476
+msgid "Route color"
+msgstr "Kolor trasy"
+
+#: src/components/collection-studio.tsx:501
+#: src/components/collection-studio.tsx:504
+msgid "Route description (optional)"
+msgstr "Opis trasy (opcjonalnie)"
+
+#: src/components/map-details.tsx:61
+msgid "Route details"
+msgstr "Szczegóły trasy"
+
+#: src/components/embed-preview.tsx:95
+msgid "Route map"
+msgstr "Mapa trasy"
+
+#: src/components/catalog-picker.tsx:212
+msgid "Route name"
+msgstr "Nazwa trasy"
+
+#: src/components/catalog-picker.tsx:286
+#: src/components/local-library.tsx:244
+msgid "Route pages"
+msgstr "Strony wyników"
+
+#: src/components/catalog-suggestion.tsx:36
+msgid "Route sent for editorial review. Your blog map is unchanged."
+msgstr ""
+"Trasa została zgłoszona do redakcji. Mapa na blogu pozostaje bez zmian."
+
+#: src/components/publisher-studio.tsx:289
+msgid "Route title (optional)"
+msgstr "Nazwa trasy (opcjonalnie)"
+
+#: includes/Presentation/Blocks/MapRenderer.php:115
+msgid "Route unavailable"
+msgstr "Trasa niedostępna"
+
+#: src/components/collection-studio.tsx:224
+msgid "Route variants"
+msgstr "Warianty tras"
+
+#: includes/Presentation/Blocks/MapRenderer.php:163
+#: src/blocks/route-map/preview.tsx:72
+#: src/blocks/route-map/save.tsx:66
+msgid "Route:"
+msgstr "Trasa:"
+
+#: src/blocks/route-map/edit.tsx:244
+msgid "Routes in collection"
+msgstr "Trasy w kolekcji"
+
+#: src/components/collection-studio.tsx:547
+msgid "Save draft and preview"
+msgstr "Zapisz szkic i pokaż podgląd"
+
+#: src/components/local-library.tsx:214
+msgid "Save local title"
+msgstr "Zapisz lokalną nazwę"
+
+#: src/components/collection-studio.tsx:256
+msgid "Saved maps with several routes"
+msgstr "Zapisane mapy z kilkoma trasami"
+
+#: src/components/catalog-picker.tsx:274
+#: src/components/collection-studio.tsx:546
+msgid "Saving map..."
+msgstr "Zapisywanie mapy..."
+
+#: src/components/catalog-picker.tsx:213
+msgid "Search by route name"
+msgstr "Wpisz nazwę trasy"
+
+#: src/components/local-library.tsx:103
+msgid "Search maps"
+msgstr "Szukaj map"
+
+#: src/components/gpx-options.tsx:65
+msgid ""
+"Select the tracks to import. Point numbers refer to the selected tracks. "
+"Separate segments remain separate."
+msgstr ""
+"Wybierz ślady do importu. Numery punktów dotyczą wybranych śladów. Oddzielne "
+"odcinki pozostaną rozdzielone."
+
+#: src/components/catalog-suggestion.tsx:75
+msgid "Send for editorial review"
+msgstr "Wyślij do oceny redakcji"
+
+#: includes/Presentation/Admin/SettingsPage.php:17
+#: src/components/connection-panel.tsx:83
+msgid "Settings"
+msgstr "Ustawienia"
+
+#: src/components/workflow.tsx:12
+msgid "Share and use"
+msgstr "Udostępnienie"
+
+#: src/components/collection-studio.tsx:603
+#: src/components/publisher-studio.tsx:381
+msgid "Share map and get shortcode"
+msgstr "Udostępnij mapę i pobierz shortcode"
+
+#: src/components/editor-map-chooser.tsx:72
+#: src/components/editor-map-chooser.tsx:80
+msgid "Share map and insert"
+msgstr "Udostępnij mapę i wstaw"
+
+#: src/components/collection-studio.tsx:572
+msgid ""
+"Sharing makes every selected route accessible to anyone with the map link. "
+"Saving a draft does not change an already shared map. Routes stay separate "
+"and their distances are not added together."
+msgstr ""
+"Po udostępnieniu każda wybrana trasa będzie dostępna dla osób mających link "
+"do mapy. Zapis szkicu nie zmienia wcześniej udostępnionej mapy. Trasy "
+"pozostają osobne, a ich dystanse nie są sumowane."
+
+#: src/components/collection-studio.tsx:445
+msgid "Short variant name (optional)"
+msgstr "Krótka nazwa wariantu (opcjonalnie)"
+
+#: src/admin/index.tsx:82
+msgid "Shortcode copied to the clipboard."
+msgstr "Shortcode został skopiowany do schowka."
+
+#: src/blocks/route-map/edit.tsx:215
+msgid "Show elevation profile"
+msgstr "Pokaż profil wysokości"
+
+#: src/blocks/route-map/edit.tsx:210
+msgid "Show route metrics"
+msgstr "Pokaż parametry trasy"
+
+#: src/blocks/route-map/edit.tsx:205
+msgid "Show route title"
+msgstr "Pokaż tytuł trasy"
+
+#: src/components/collection-studio.tsx:226
+msgid ""
+"Show several trips on one map, such as weekend ideas or different ways to "
+"reach a summit. Readers can explore each route separately."
+msgstr ""
+"Pokaż kilka tras na jednej mapie, np. propozycje wycieczek na weekend lub "
+"różne wejścia na szczyt. Czytelnik może przeglądać każdą trasę osobno."
+
+#: src/components/publisher-studio.tsx:403
+msgid ""
+"Start by uploading a GPX file or planning a route above. You can return to "
+"unfinished drafts later."
+msgstr ""
+"Zacznij od wgrania pliku GPX lub zaplanowania trasy powyżej. Do "
+"niedokończonych szkiców możesz wrócić później."
+
+#: src/components/publisher-report.tsx:98
+msgid "Status"
+msgstr "Status"
+
+#: includes/Presentation/Admin/LibraryPage.php:21
+#: src/admin/index.tsx:25
+msgid "Submissions to TrailUp"
+msgstr "Zgłoszenia do TrailUp"
+
+#: src/components/catalog-suggestion.tsx:24
+#: src/components/publisher-studio.tsx:456
+#: src/components/publisher-studio.tsx:491
+msgid "Suggest this route for the catalog"
+msgstr "Zgłoś tę trasę do katalogu"
+
+#: src/components/collection-studio.tsx:44
+msgid "Teal"
+msgstr "Turkusowy"
+
+#: src/components/publisher-report.tsx:124
+msgid ""
+"Technical measurement is disabled. No counters are collected by this "
+"feature; maps and shortcodes work normally."
+msgstr ""
+"Pomiar techniczny jest wyłączony. Ta funkcja nie zbiera liczników. Mapy i "
+"shortcode działają normalnie."
+
+#: src/components/publisher-report.tsx:172
+msgid "Technical report"
+msgstr "Raport techniczny"
+
+#: includes/Presentation/Privacy/ErrorMessages.php:48
+msgid ""
+"The TrailUp catalog is temporarily unavailable or the route is no longer "
+"public."
+msgstr ""
+"Katalog TrailUp jest chwilowo niedostępny lub trasa nie jest już publiczna."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:49
+msgid "The TrailUp service could not be reached. Try again with the same file."
+msgstr ""
+"Nie udało się połączyć z TrailUp. Spróbuj ponownie z tym samym plikiem."
+
+#: src/components/connection-panel.tsx:150
+msgid "The address or connection changed. Connect this installation again."
+msgstr "Adres lub połączenie uległy zmianie. Połącz tę instalację ponownie."
+
+#: src/components/connection-panel.tsx:98
+msgid ""
+"The blog library is connected. Authors can import GPX without access to the "
+"private part of this account."
+msgstr ""
+"Biblioteka bloga jest połączona. Autorzy mogą importować GPX bez dostępu do "
+"prywatnej części tego konta."
+
+#: src/components/publisher-studio.tsx:249
+msgid ""
+"The current map in your posts will stay unchanged until you review and share "
+"the new version."
+msgstr ""
+"Mapa w istniejących wpisach pozostanie bez zmian, dopóki nie sprawdzisz i "
+"nie udostępnisz nowej wersji."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:50
+msgid "The draft or map is unavailable."
+msgstr "Szkic lub mapa są niedostępne."
+
+#: src/components/embed-preview.tsx:119
+msgid "The interactive map is unavailable. Try loading it again."
+msgstr "Mapa interaktywna jest niedostępna. Spróbuj wczytać ją ponownie."
+
+#: src/components/workflow.tsx:64
+msgid ""
+"The interactive map will stop working in every post where it is embedded. "
+"Existing article text and local preview images will remain."
+msgstr ""
+"Mapa interaktywna przestanie działać we wszystkich wpisach, w których jest "
+"osadzona. Tekst artykułów i lokalne obrazy podglądu pozostaną dostępne."
+
+#: includes/Presentation/Blocks/MapRenderer.php:115
+msgid "The map could not be loaded."
+msgstr "Nie udało się wczytać mapy."
+
+#: src/components/planner-launcher.tsx:43
+msgid ""
+"The planner opens in a new tab. Plan your route, choose Add to blog, then "
+"return here to review it before sharing."
+msgstr ""
+"Planer otworzy się w nowej karcie. Zaplanuj trasę, wybierz „Dodaj do bloga”, "
+"a następnie wróć tutaj, aby ją sprawdzić przed udostępnieniem."
+
+#: src/components/planner-launcher.tsx:24
+msgid "The planner session expired. Open a new planner."
+msgstr "Sesja planera wygasła. Otwórz nowy planer."
+
+#: includes/Presentation/Admin/SettingsPage.php:52
+msgid ""
+"The player includes visible TrailUp branding and links to the displayed "
+"route. The extra caption below a map is optional and off by default."
+msgstr ""
+"Odtwarzacz zawiera widoczne oznaczenie TrailUp i linki do trasy. Dodatkowy "
+"podpis pod mapą jest opcjonalny i domyślnie wyłączony."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:51
+msgid "The publisher service is temporarily unavailable."
+msgstr "Usługa wydawcy jest chwilowo niedostępna."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:52
+msgid "The request conflicts with a newer draft. Refresh the library."
+msgstr "Istnieje nowszy szkic. Odśwież bibliotekę przed zapisaniem zmian."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:70
+msgid "The request could not be completed. Try again or reconnect TrailUp."
+msgstr ""
+"Nie udało się wykonać operacji. Spróbuj ponownie lub połącz TrailUp jeszcze "
+"raz."
+
+#: src/components/publisher-report.tsx:133
+msgid ""
+"These counters describe technical API requests and recorded link "
+"transitions, not readers or complete map views. Cache, robots and blockers "
+"affect counts. Data is retained for 90 days and covers connected own maps "
+"and collections."
+msgstr ""
+"Liczniki opisują żądania techniczne API i zarejestrowane przejścia przez "
+"linki. Nie określają liczby czytelników ani pełnych wyświetleń map. Wpływają "
+"na nie pamięć podręczna, roboty i blokady przeglądarki. Dane dotyczą "
+"połączonych własnych map i kolekcji, a przechowywane są przez 90 dni."
+
+#: src/components/publisher-studio.tsx:495
+msgid ""
+"This is optional. Your map can be used in posts without submitting it to the "
+"TrailUp catalog."
+msgstr ""
+"To opcjonalne. Możesz używać mapy we wpisach bez zgłaszania jej do katalogu "
+"TrailUp."
+
+#: src/blocks/route-map/preview.tsx:32
+msgid ""
+"This is the widget readers will see. Its layout adapts to the width of your "
+"article."
+msgstr ""
+"Tak będzie wyglądał widget we wpisie. Układ dopasuje się do szerokości "
+"artykułu."
+
+#: src/admin/index.tsx:50
+msgid "This map is saved in the map library."
+msgstr "Mapa jest zapisana w bibliotece map."
+
+#: src/components/publisher-studio.tsx:346
+msgid ""
+"This preview is private. Sharing makes the map accessible to anyone with its "
+"link, even before you publish your post. It does not add the route to the "
+"TrailUp catalog."
+msgstr ""
+"Ten podgląd jest prywatny. Po udostępnieniu mapa będzie dostępna dla osób "
+"mających link, także przed publikacją wpisu. Trasa nie zostanie dodana do "
+"katalogu TrailUp."
+
+#: src/components/collection-studio.tsx:151
+msgid ""
+"This route is already on this map, or the map has reached its 20-route limit."
+msgstr "Ta trasa jest już na mapie lub mapa zawiera maksymalną liczbę 20 tras."
+
+#: includes/Presentation/Shortcodes/MapShortcode.php:65
+#: src/components/embed-preview.tsx:86
+msgid "This route map is unavailable."
+msgstr "Mapa tej trasy jest niedostępna."
+
+#: src/components/publisher-report.tsx:86
+msgid ""
+"To suggest a route, open Add your own route, find it in My routes and choose "
+"Suggest this route for the catalog from its actions menu. Your blog map "
+"stays available during review."
+msgstr ""
+"Aby zgłosić trasę, otwórz zakładkę „Dodaj własną trasę”, znajdź ją w sekcji "
+"„Moje trasy” i wybierz „Zaproponuj tę trasę do katalogu” w menu działań. "
+"Mapa we wpisach pozostanie dostępna podczas oceny."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:53
+msgid "Too many pending requests. Wait and try again."
+msgstr "Zbyt wiele oczekujących operacji. Poczekaj i spróbuj ponownie."
+
+#: src/gpx/selection.ts:27
+msgid "Track"
+msgstr "Ślad"
+
+#: src/components/publisher-report.tsx:50
+msgid ""
+"Track the own routes you have suggested for the TrailUp catalog. Submitting "
+"a route is optional and is not needed to use its map in a post."
+msgstr ""
+"Sprawdź status własnych tras zaproponowanych do katalogu TrailUp. Zgłoszenie "
+"jest opcjonalne i nie jest potrzebne do osadzenia mapy we wpisie."
+
+#: src/components/gpx-options.tsx:63
+msgid "Tracks and optional trimming"
+msgstr "Ślady i opcjonalne skrócenie trasy"
+
+#: trailup-maps.php:1
+msgid "TrailUp - Hiking Maps & GPX"
+msgstr "TrailUp - Mapy tras i GPX"
+
+#: includes/Presentation/Admin/SettingsPage.php:17
+#: includes/Presentation/Admin/SettingsPage.php:48
+msgid "TrailUp Maps"
+msgstr "Mapy TrailUp"
+
+#: includes/Presentation/Assets.php:61
+#: trailup-maps.php:41
+msgid ""
+"TrailUp Maps is missing required plugin files. Reinstall the complete plugin "
+"ZIP from Plugins > Add New Plugin > Upload Plugin."
+msgstr ""
+"Brakuje wymaganych plików TrailUp Maps. Zainstaluj ponownie kompletny ZIP "
+"wtyczki: Wtyczki > Dodaj nową wtyczkę > Wyślij wtyczkę na serwer."
+
+#: trailup-maps.php:40
+msgid ""
+"TrailUp Maps requires PHP 8.2 or newer. Ask your hosting provider to update "
+"PHP."
+msgstr ""
+"TrailUp Maps wymaga PHP 8.2 lub nowszego. Poproś dostawcę hostingu o "
+"aktualizację PHP."
+
+#: src/components/connection-panel.tsx:88
+msgid "TrailUp account"
+msgstr "Konto TrailUp"
+
+#: src/components/connection-panel.tsx:82
+msgid "TrailUp account connected."
+msgstr "Konto TrailUp połączone."
+
+#: src/components/collection-studio.tsx:636
+msgid "TrailUp catalog"
+msgstr "Katalog TrailUp"
+
+#: src/components/connection-panel.tsx:87
+msgid "TrailUp connection"
+msgstr "Połączenie TrailUp"
+
+#: includes/Presentation/Admin/HelpPage.php:17
+#: includes/Presentation/Admin/HelpPage.php:26
+msgid "TrailUp help"
+msgstr "Pomoc TrailUp"
+
+#: src/api/client.ts:67
+msgid "TrailUp is temporarily unavailable."
+msgstr "TrailUp jest chwilowo niedostępny."
+
+#: src/blocks/route-map/index.ts:13
+msgid "TrailUp map"
+msgstr "Mapa TrailUp"
+
+#: includes/Presentation/Admin/LibraryPage.php:18
+#: src/admin/index.tsx:26
+msgid "TrailUp maps"
+msgstr "Mapy TrailUp"
+
+#: includes/Presentation/Admin/SettingsPage.php:51
+msgid "TrailUp privacy policy"
+msgstr "Polityka prywatności TrailUp"
+
+#: src/blocks/route-map/edit.tsx:78
+#: src/components/catalog-picker.tsx:270
+#: src/components/local-library.tsx:151
+msgid "TrailUp route"
+msgstr "Trasa TrailUp"
+
+#: src/blocks/route-collection/block.json:1
+#: src/blocks/route-collection/index.ts:12
+#: src/blocks/route-map/edit.tsx:290
+msgid "TrailUp route collection"
+msgstr "Kolekcja tras TrailUp"
+
+#: includes/Presentation/Blocks/MapRenderer.php:77
+#: src/blocks/route-map/block.json:1
+#: src/blocks/route-map/deprecated.tsx:16
+#: src/blocks/route-map/edit.tsx:240
+#: src/blocks/route-map/edit.tsx:291
+#: src/blocks/route-map/legacy-save.tsx:20
+#: src/blocks/route-map/preview.tsx:59
+#: src/blocks/route-map/save.tsx:35
+#: src/blocks/route-map/save.tsx:66
+msgid "TrailUp route map"
+msgstr "Mapa trasy TrailUp"
+
+#: src/components/editor-map-chooser.tsx:91
+msgid "TrailUp routes"
+msgstr "Trasy TrailUp"
+
+#: includes/Presentation/Blocks/MapRenderer.php:115
+#: src/components/embed-preview.tsx:128
+#: src/components/map-details.tsx:76
+msgid "Try again"
+msgstr "Spróbuj ponownie"
+
+#: includes/Presentation/Privacy/ErrorMessages.php:54
+msgid "Unable to create preview metadata."
+msgstr "Nie udało się utworzyć metadanych podglądu."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:55
+msgid "Unable to download the attributed map preview."
+msgstr "Nie udało się pobrać podglądu mapy z oznaczeniami źródeł."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:56
+msgid "Unable to encrypt publisher credentials."
+msgstr "Nie udało się zaszyfrować danych połączenia wydawcy."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:57
+msgid "Unable to load the local map."
+msgstr "Nie udało się wczytać lokalnej mapy."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:58
+msgid "Unable to load the private collection preview."
+msgstr "Nie udało się wczytać prywatnego podglądu kolekcji."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:59
+msgid "Unable to load the private draft preview."
+msgstr "Nie udało się wczytać prywatnego podglądu szkicu."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:60
+msgid "Unable to prepare the preview."
+msgstr "Nie udało się przygotować podglądu."
+
+#: src/components/publisher-studio.tsx:113
+msgid "Unable to process this GPX. Choose the file again or try later."
+msgstr ""
+"Nie udało się przetworzyć GPX. Wybierz plik ponownie lub spróbuj później."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:61
+msgid "Unable to read preview size."
+msgstr "Nie udało się odczytać rozmiaru podglądu."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:62
+msgid "Unable to read the uploaded GPX file."
+msgstr "Nie udało się odczytać przesłanego pliku GPX."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:63
+msgid "Unable to save publisher credentials."
+msgstr "Nie udało się zapisać danych połączenia wydawcy."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:64
+msgid "Unable to save the local map."
+msgstr "Nie udało się zapisać lokalnej mapy."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:65
+msgid "Unable to store the map preview."
+msgstr "Nie udało się zapisać podglądu mapy."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:66
+msgid "Unsupported catalog contract."
+msgstr "Nieobsługiwana wersja interfejsu katalogu."
+
+#: src/components/editor-map-chooser.tsx:108
+#: src/components/publisher-studio.tsx:202
+#: src/components/publisher-studio.tsx:210
+#: src/components/publisher-studio.tsx:243
+msgid "Upload a GPX file"
+msgstr "Wgraj plik GPX"
+
+#: src/components/publisher-studio.tsx:321
+msgid "Uploading route..."
+msgstr "Wgrywanie trasy..."
+
+#: includes/Presentation/Admin/HelpPage.php:32
+msgid ""
+"Use the blog library to rename or duplicate a local reference and check its "
+"usage before updating a published map."
+msgstr ""
+"W bibliotece bloga możesz zmienić lokalną nazwę mapy, utworzyć jej kopię i "
+"sprawdzić miejsca użycia przed aktualizacją opublikowanej mapy."
+
+#: src/admin/index.tsx:47
+#: src/components/catalog-picker.tsx:179
+#: src/components/catalog-picker.tsx:275
+#: src/components/collection-studio.tsx:294
+#: src/components/collection-studio.tsx:739
+#: src/components/local-library.tsx:154
+#: src/components/publisher-studio.tsx:426
+#: src/components/publisher-studio.tsx:508
+msgid "Use this map"
+msgstr "Użyj tej mapy"
+
+#: src/components/collection-studio.tsx:420
+msgid "Variant actions"
+msgstr "Opcje wariantu"
+
+#: src/blocks/route-map/deprecated.tsx:21
+#: src/blocks/route-map/legacy-save.tsx:51
+msgid "View this route in TrailUp"
+msgstr "Zobacz tę trasę w TrailUp"
+
+#: src/components/connection-panel.tsx:143
+msgid "Waiting for approval. This page will connect automatically."
+msgstr "Oczekiwanie na zatwierdzenie. Ta strona połączy się automatycznie."
+
+#: src/components/planner-launcher.tsx:89
+msgid "Waiting for the route. You can reopen the same planner link."
+msgstr ""
+"Oczekiwanie na trasę. Możesz ponownie otworzyć ten sam link do planera."
+
+#: src/components/local-library.tsx:172
+#: src/components/local-library.tsx:220
+msgid "Where this map is used"
+msgstr "Gdzie użyto tej mapy"
+
+#: src/blocks/route-map/preview.tsx:27
+msgid "Widget preview"
+msgstr "Podgląd widgetu"
+
+#: includes/Presentation/Privacy/ErrorMessages.php:67
+msgid "WordPress keys changed. Reconnect the TrailUp account."
+msgstr "Klucze WordPressa uległy zmianie. Połącz konto TrailUp ponownie."
+
+#: src/admin/index.tsx:88
+msgid "You can also select and copy the shortcode manually."
+msgstr "Możesz też zaznaczyć i skopiować shortcode ręcznie."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:68
+msgid "You cannot edit this local map."
+msgstr "Nie możesz edytować tej lokalnej mapy."
+
+#: includes/Presentation/Admin/LibraryPage.php:81
+#: includes/Presentation/Admin/SettingsPage.php:44
+#: includes/Presentation/Rest/CatalogController.php:164
+msgid "You cannot manage TrailUp maps."
+msgstr "Nie możesz zarządzać mapami TrailUp."
+
+#: includes/Presentation/Privacy/ErrorMessages.php:69
+msgid "You cannot manage this map."
+msgstr "Nie możesz zarządzać tą mapą."
+
+#: src/components/local-library.tsx:120
+msgid "Your map library is empty."
+msgstr "Biblioteka map jest pusta."
+
+#: src/components/collection-studio.tsx:266
+msgid "Your maps with several routes will appear here"
+msgstr "Tutaj pojawią się Twoje mapy z kilkoma trasami"
+
+#: src/components/publisher-studio.tsx:401
+msgid "Your routes will appear here"
+msgstr "Tutaj pojawią się Twoje trasy"
+
+#: src/components/catalog-picker.tsx:222
+msgid "e.g. tatry"
+msgstr "np. tatry"
+
+#: src/components/local-library.tsx:148
+msgid "routes"
+msgstr "tras"

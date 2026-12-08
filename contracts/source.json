@@ -1,0 +1,8 @@
+{
+  "exportVersion": 1,
+  "sourceRepository": "jarek512-ctrl/trailup",
+  "sourceSpec": "packages/contracts/openapi/trailup-v1.json",
+  "sourceApiVersion": "1.0.0",
+  "sourceSha256": "0c076cb28bc6401a8dab97e869cbf254c7810e16911e3da49291e534cf1a4853",
+  "snapshotSha256": "811f42eb5c2c2eb44d4028aabd50aee976a1c060525cab10d035a0e9ff7934e0"
+}
